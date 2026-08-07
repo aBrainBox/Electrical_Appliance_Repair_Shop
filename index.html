@@ -1,1 +1,731 @@
-test
+<!DOCTYPE html>
+<html lang="en" data-theme="light" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VoltCraft | Fast & Reliable Electrical Appliance Repairs</title>
+  <meta name="description" content="VoltCraft provides expert repair services for household electrical appliances including fans, irons, mixer grinders, geysers, induction stoves, and small kitchen devices. Certified technicians, fast turnaround & 90-day warranty.">
+  <meta name="keywords" content="appliance repair, fan repair, mixer grinder repair, geyser service, induction stove repair, home pickup repair, electrical technician">
+  
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <!-- Custom Stylesheets -->
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+  <link rel="stylesheet" href="assets/css/rtl.css">
+
+  <!-- Schema.org Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "VoltCraft Electrical Appliance Repair",
+    "image": "assets/images/hero_workshop.png",
+    "telephone": "+1-800-555-8658",
+    "email": "support@voltcraftrepair.com",
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "742 Evergreen Terrace",
+      "addressLocality": "Techville",
+      "addressRegion": "CA",
+      "postalCode": "90210",
+      "addressCountry": "US"
+    },
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+      "opens": "08:00",
+      "closes": "20:00"
+    }
+  }
+  </script>
+  <link rel="icon" href="assets/images/icons/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-custom fixed-top" id="mainNavbar">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">
+          <div class="brand-icon">
+            <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+          </div>
+          <span>VoltCraft</span>
+        </a>
+
+        <button class="navbar-toggler border-0" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title fw-bold">VoltCraft Menu</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+          </div>
+          <div class="offcanvas-body">
+            <ul class="navbar-nav mx-auto mb-2 mb-lg-0 align-items-lg-center">
+              <li class="nav-item"><a class="nav-link active" href="index.html">Home 1</a></li>
+              <li class="nav-item"><a class="nav-link" href="home-2.html">Home 2</a></li>
+              <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+              <li class="nav-item"><a class="nav-link" href="pricing.html">Pricing</a></li>
+              <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+
+
+              <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            </ul>
+
+            <div class="d-flex align-items-center gap-2">
+              <button class="theme-toggle-btn" aria-label="Toggle theme"></button>
+              <button class="rtl-toggle-btn" aria-label="Toggle RTL">RTL</button>
+              <button type="button" class="btn-electric ms-2" data-bs-toggle="modal" data-bs-target="#bookingModal">Book Repair</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Section 1: Premium Hero -->
+    <section class="hero-wrapper">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6 fade-up">
+            <div class="badge-tech mb-3">
+              <svg width="16" height="16" fill="currentColor" viewBox="0 0 16 16"><path d="M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16zm.93-9.412-1 4.705c-.07.34.029.533.304.533.194 0 .487-.07.686-.246l-.088.416c-.287.346-.92.598-1.465.598-.703 0-1.002-.422-.808-1.319l.738-3.468c.064-.293.006-.399-.287-.47l-.451-.081.082-.381 2.29-.287zM8 5.5a1 1 0 1 1 0-2 1 1 0 0 1 0 2z"/></svg>
+              <span>Same-Day Diagnostic & Repair Guarantee</span>
+            </div>
+            
+            <h1 class="hero-title">
+              Fast & Reliable <span class="text-gradient">Electrical Appliance</span> Repairs
+            </h1>
+            
+            <p class="section-desc mb-4">
+              Restoring your essential household appliances with master precision. From fans and mixers to geysers and induction stoves, our certified technicians deliver 5-star service with genuine parts.
+            </p>
+
+            <div class="d-flex flex-wrap gap-3 mb-4">
+              <button type="button" class="btn-electric pulse-glow" data-bs-toggle="modal" data-bs-target="#bookingModal">
+                <span>Book Repair Now</span>
+                <svg width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
+              </button>
+              <a href="pricing.html" class="btn-outline-glass">
+                <span>View Pricing Guide</span>
+              </a>
+            </div>
+
+            <div class="hero-stats">
+              <div>
+                <div class="stat-number" data-count="18500">0</div>
+                <div class="stat-label">Appliance Repairs</div>
+              </div>
+              <div>
+                <div class="stat-number" data-count="99">0</div>
+                <div class="stat-label">% Success Rate</div>
+              </div>
+              <div>
+                <div class="stat-number" data-count="90">0</div>
+                <div class="stat-label">Days Warranty</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6 fade-up">
+            <div class="hero-visual">
+              <img src="assets/images/hero_workshop.png" alt="Electrical Appliance Repair Workshop" class="hero-main-img">
+              
+              <div class="floating-badge badge-1">
+                <div class="badge-icon bg-primary text-white rounded-circle p-2">
+                  <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                </div>
+                <div>
+                  <div class="fw-bold fs-6">Certified Technicians</div>
+                  <small class="text-muted">Master Electrical Engineers</small>
+                </div>
+              </div>
+
+              <div class="floating-badge badge-2">
+                <div class="badge-icon bg-success text-white rounded-circle p-2">
+                  <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                </div>
+                <div>
+                  <div class="fw-bold fs-6">Home Pickup</div>
+                  <small class="text-muted">Free Diagnostics & Return</small>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Popular Appliance Repairs -->
+    <section class="py-5 bg-alt">
+      <div class="container py-4">
+        <div class="text-center mb-5 fade-up">
+          <span class="section-tag">Master Repair Services</span>
+          <h2 class="section-title">Popular Appliance Repairs</h2>
+          <p class="section-desc mx-auto">We diagnose and restore all major household electrical devices back to factory performance standards.</p>
+        </div>
+
+        <div class="row g-4">
+          <!-- Fan Repair Card -->
+          <div class="col-md-6 col-lg-4 fade-up">
+            <div class="service-card h-100 text-center align-items-center">
+              <div class="service-card-img-container">
+                <img src="assets/images/fan_repair.png" alt="Fan Repair" class="img-fluid">
+              </div>
+              <h3 class="h5 fw-bold mb-2">Fan Repair</h3>
+              <p class="text-muted small mb-3">Ceiling fans, table fans, exhaust fans motor winding, capacitor replacement, & noise reduction.</p>
+              <div class="service-price-tag">
+                <span class="badge-tech">Avg: 45 Mins</span>
+                <span class="price-val">From $19</span>
+              </div>
+              <a href="service-details.html" class="btn btn-sm btn-outline-primary mt-3 w-100 rounded-pill">View Repair Details</a>
+            </div>
+          </div>
+
+          <!-- Electric Iron Card -->
+          <div class="col-md-6 col-lg-4 fade-up">
+            <div class="service-card h-100 text-center align-items-center">
+              <div class="service-card-img-container">
+                <img src="assets/images/iron_repair.png" alt="Electric Iron Repair" class="img-fluid">
+              </div>
+              <h3 class="h5 fw-bold mb-2">Electric Iron Repair</h3>
+              <p class="text-muted small mb-3">Thermostat calibration, heating element replacement, steam jet cleaning, and cord wiring.</p>
+              <div class="service-price-tag">
+                <span class="badge-tech">Avg: 30 Mins</span>
+                <span class="price-val">From $15</span>
+              </div>
+              <a href="service-details.html" class="btn btn-sm btn-outline-primary mt-3 w-100 rounded-pill">View Repair Details</a>
+            </div>
+          </div>
+
+          <!-- Mixer Grinder Card -->
+          <div class="col-md-6 col-lg-4 fade-up">
+            <div class="service-card h-100 text-center align-items-center">
+              <div class="service-card-img-container">
+                <img src="assets/images/mixer_repair.png" alt="Mixer & Juicer Repair" class="img-fluid">
+              </div>
+              <h3 class="h5 fw-bold mb-2">Mixer & Juicer Repair</h3>
+              <p class="text-muted small mb-3">Armature rewinding, carbon brush change, coupler replacement, and jar blade sharpening.</p>
+              <div class="service-price-tag">
+                <span class="badge-tech">Avg: 60 Mins</span>
+                <span class="price-val">From $25</span>
+              </div>
+              <a href="service-details.html" class="btn btn-sm btn-outline-primary mt-3 w-100 rounded-pill">View Repair Details</a>
+            </div>
+          </div>
+
+          <!-- Geyser Card -->
+          <div class="col-md-6 col-lg-4 fade-up">
+            <div class="service-card h-100 text-center align-items-center">
+              <div class="service-card-img-container">
+                <img src="assets/images/geyser_repair.png" alt="Geyser & Water Heater" class="img-fluid">
+              </div>
+              <h3 class="h5 fw-bold mb-2">Geyser & Water Heater</h3>
+              <p class="text-muted small mb-3">Thermostat failure fixing, heating coil replacement, water leak sealing, & safety valve audit.</p>
+              <div class="service-price-tag">
+                <span class="badge-tech">Avg: 90 Mins</span>
+                <span class="price-val">From $35</span>
+              </div>
+              <a href="service-details.html" class="btn btn-sm btn-outline-primary mt-3 w-100 rounded-pill">View Repair Details</a>
+            </div>
+          </div>
+
+          <!-- Induction Stove Card -->
+          <div class="col-md-6 col-lg-4 fade-up">
+            <div class="service-card h-100 text-center align-items-center">
+              <div class="service-card-img-container">
+                <img src="assets/images/stove_repair.png" alt="Induction Stove Repair" class="img-fluid">
+              </div>
+              <h3 class="h5 fw-bold mb-2">Induction Stove Repair</h3>
+              <p class="text-muted small mb-3">IGBT transistor replacement, main motherboard PCB repair, touch panel fix, and coil tuning.</p>
+              <div class="service-price-tag">
+                <span class="badge-tech">Avg: 60 Mins</span>
+                <span class="price-val">From $29</span>
+              </div>
+              <a href="service-details.html" class="btn btn-sm btn-outline-primary mt-3 w-100 rounded-pill">View Repair Details</a>
+            </div>
+          </div>
+
+          <!-- Kitchen Appliance Card -->
+          <div class="col-md-6 col-lg-4 fade-up">
+            <div class="service-card h-100 text-center align-items-center">
+              <div class="service-card-img-container">
+                <img src="assets/images/kettle_repair.png" alt="Electric Kettle & Toaster" class="img-fluid">
+              </div>
+              <h3 class="h5 fw-bold mb-2">Electric Kettle & Toaster</h3>
+              <p class="text-muted small mb-3">Base contact connector repair, auto shut-off switch replacement, & thermal fuse fixes.</p>
+              <div class="service-price-tag">
+                <span class="badge-tech">Avg: 30 Mins</span>
+                <span class="price-val">From $12</span>
+              </div>
+              <a href="service-details.html" class="btn btn-sm btn-outline-primary mt-3 w-100 rounded-pill">View Repair Details</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Why Customers Choose Us -->
+    <section class="py-5">
+      <div class="container py-4">
+        <div class="text-center mb-5 fade-up">
+          <span class="section-tag">Unmatched Quality</span>
+          <h2 class="section-title">Why Customers Choose VoltCraft</h2>
+          <p class="section-desc mx-auto">We combine engineering expertise with absolute pricing transparency and convenience.</p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-4 fade-up">
+            <div class="surface-card h-100 text-center">
+              <div class="badge-icon bg-primary text-white rounded-circle p-3 mx-auto mb-3" style="width: 56px; height: 56px;">
+                <svg width="28" height="28" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+              </div>
+              <h3 class="h5 fw-bold mb-2">Certified Technicians</h3>
+              <p class="text-muted small">Every technician on our bench undergoes 200+ hours of diagnostic testing certification.</p>
+            </div>
+          </div>
+
+          <div class="col-md-4 fade-up">
+            <div class="surface-card h-100 text-center">
+              <div class="badge-icon bg-primary text-white rounded-circle p-3 mx-auto mb-3" style="width: 56px; height: 56px;">
+                <svg width="28" height="28" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+              </div>
+              <h3 class="h5 fw-bold mb-2">Same-Day Turnaround</h3>
+              <p class="text-muted small">85% of standard appliance repairs are completed and tested on the exact same day.</p>
+            </div>
+          </div>
+
+          <div class="col-md-4 fade-up">
+            <div class="surface-card h-100 text-center">
+              <div class="badge-icon bg-primary text-white rounded-circle p-3 mx-auto mb-3" style="width: 56px; height: 56px;">
+                <svg width="28" height="28" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path></svg>
+              </div>
+              <h3 class="h5 fw-bold mb-2">Original Spare Parts</h3>
+              <p class="text-muted small">Direct sourcing from OEM manufacturers ensures longevity and maximum energy efficiency.</p>
+            </div>
+          </div>
+
+          <div class="col-md-4 fade-up">
+            <div class="surface-card h-100 text-center">
+              <div class="badge-icon bg-primary text-white rounded-circle p-3 mx-auto mb-3" style="width: 56px; height: 56px;">
+                <svg width="28" height="28" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"></path></svg>
+              </div>
+              <h3 class="h5 fw-bold mb-2">90-Day Hassle-Free Warranty</h3>
+              <p class="text-muted small">Every repair comes backed by our ironclad 90-day parts and labor service guarantee.</p>
+            </div>
+          </div>
+
+          <div class="col-md-4 fade-up">
+            <div class="surface-card h-100 text-center">
+              <div class="badge-icon bg-primary text-white rounded-circle p-3 mx-auto mb-3" style="width: 56px; height: 56px;">
+                <svg width="28" height="28" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+              </div>
+              <h3 class="h5 fw-bold mb-2">Transparent Flat Rates</h3>
+              <p class="text-muted small">No hidden service charges or surprises. You approve the exact quote before any work starts.</p>
+            </div>
+          </div>
+
+          <div class="col-md-4 fade-up">
+            <div class="surface-card h-100 text-center">
+              <div class="badge-icon bg-primary text-white rounded-circle p-3 mx-auto mb-3" style="width: 56px; height: 56px;">
+                <svg width="28" height="28" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path></svg>
+              </div>
+              <h3 class="h5 fw-bold mb-2">Free Home Pickup & Drop</h3>
+              <p class="text-muted small">We collect your faulty appliance from your doorstep and deliver it back freshly cleaned.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Repair Process Timeline -->
+    <section class="py-5 bg-alt">
+      <div class="container py-4">
+        <div class="text-center mb-5 fade-up">
+          <span class="section-tag">Smooth Workflow</span>
+          <h2 class="section-title">Our 5-Step Repair Process</h2>
+          <p class="section-desc mx-auto">Seamless execution from diagnostic inspection to quality testing and final delivery.</p>
+        </div>
+
+        <div class="row g-4 timeline-track">
+          <div class="col-md">
+            <div class="timeline-step">
+              <div class="step-number">1</div>
+              <h3 class="h6 fw-bold">Diagnosis</h3>
+              <p class="small text-muted mb-0">Multi-point diagnostic bench audit using digital multimeters.</p>
+            </div>
+          </div>
+
+          <div class="col-md">
+            <div class="timeline-step">
+              <div class="step-number">2</div>
+              <h3 class="h6 fw-bold">Estimate</h3>
+              <p class="small text-muted mb-0">Transparent quote sent to your phone with detailed breakdown.</p>
+            </div>
+          </div>
+
+          <div class="col-md">
+            <div class="timeline-step">
+              <div class="step-number">3</div>
+              <h3 class="h6 fw-bold">Master Repair</h3>
+              <p class="small text-muted mb-0">Precision component replacement & motor rewinding by experts.</p>
+            </div>
+          </div>
+
+          <div class="col-md">
+            <div class="timeline-step">
+              <div class="step-number">4</div>
+              <h3 class="h6 fw-bold">Quality Test</h3>
+              <p class="small text-muted mb-0">Full load thermal & electrical safety compliance checking.</p>
+            </div>
+          </div>
+
+          <div class="col-md">
+            <div class="timeline-step">
+              <div class="step-number">5</div>
+              <h3 class="h6 fw-bold">Delivery</h3>
+              <p class="small text-muted mb-0">Cleaned & packaged appliance returned with 90-day warranty card.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Verified Customer Reviews -->
+    <section class="py-5">
+      <div class="container py-4">
+        <div class="text-center mb-5 fade-up">
+          <span class="section-tag">Happy Clients</span>
+          <h2 class="section-title">Verified Customer Reviews</h2>
+          <p class="section-desc mx-auto">Read real feedback from local homeowners who trust VoltCraft with their small home appliances.</p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-4 fade-up">
+            <div class="glass-card p-4 h-100 d-flex flex-column justify-content-between">
+              <div>
+                <div class="text-warning mb-3">
+                  ★★★★★
+                </div>
+                <p class="small text-muted mb-4">
+                  "My kitchen mixer started sparking mid-use. VoltCraft picked it up, replaced the carbon brushes, and brought it back the very next day. Exceptional service!"
+                </p>
+              </div>
+              <div class="d-flex align-items-center gap-3">
+                <div class="avatar-icon bg-primary text-white rounded-circle d-flex align-items-center justify-content-center fw-bold" style="width: 45px; height: 45px;">
+                  SA
+                </div>
+                <div>
+                  <h4 class="h6 fw-bold mb-0">Sarah Adams</h4>
+                  <small class="text-muted small">Mixer Repair Client</small>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4 fade-up">
+            <div class="glass-card p-4 h-100 d-flex flex-column justify-content-between">
+              <div>
+                <div class="text-warning mb-3">
+                  ★★★★★
+                </div>
+                <p class="small text-muted mb-4">
+                  "Our wall geyser stopped heating. Their technician arrived within the scheduled time, diagnosed a faulty thermostat, and swapped it in under an hour. Very clean work."
+                </p>
+              </div>
+              <div class="d-flex align-items-center gap-3">
+                <div class="avatar-icon bg-success text-white rounded-circle d-flex align-items-center justify-content-center fw-bold" style="width: 45px; height: 45px; background-color: var(--success) !important;">
+                  DM
+                </div>
+                <div>
+                  <h4 class="h6 fw-bold mb-0">David Miller</h4>
+                  <small class="text-muted small">Water Heater Client</small>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4 fade-up">
+            <div class="glass-card p-4 h-100 d-flex flex-column justify-content-between">
+              <div>
+                <div class="text-warning mb-3">
+                  ★★★★★
+                </div>
+                <p class="small text-muted mb-4">
+                  "Outstanding service for my induction cooktop. They did a circuit-level board repair instead of trying to sell me a whole new PCB, saving me $60. Highly recommended!"
+                </p>
+              </div>
+              <div class="d-flex align-items-center gap-3">
+                <div class="avatar-icon bg-accent text-white rounded-circle d-flex align-items-center justify-content-center fw-bold" style="width: 45px; height: 45px; background-color: var(--accent) !important;">
+                  JK
+                </div>
+                <div>
+                  <h4 class="h6 fw-bold mb-0">James K.</h4>
+                  <small class="text-muted small">Induction Stove Client</small>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: Frequently Asked Questions -->
+    <section class="py-5 bg-alt">
+      <div class="container py-4">
+        <div class="text-center mb-5 fade-up">
+          <span class="section-tag">Have Questions?</span>
+          <h2 class="section-title">Frequently Asked Questions</h2>
+          <p class="section-desc mx-auto">Get answers to the most common questions regarding appliance pickup, timelines, parts, and warranty.</p>
+        </div>
+
+        <div class="max-w-700 mx-auto fade-up">
+          <div class="accordion accordion-custom" id="faqAccordion">
+            <div class="accordion-item glass-card mb-3 border-0">
+              <h3 class="accordion-header" id="headingOne">
+                <button class="accordion-button collapsed bg-transparent text-white fw-bold py-3" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="false" aria-controls="collapseOne">
+                  How does the Doorstep Pickup & Delivery work?
+                </button>
+              </h3>
+              <div id="collapseOne" class="accordion-collapse collapse" aria-labelledby="headingOne" data-bs-parent="#faqAccordion">
+                <div class="accordion-body text-muted small pt-0">
+                  Simply book a slot online. Our logistics technician will arrive, safely wrap your appliance, collect it, and transport it to our diagnostic workbench. After repair, we return it to your doorstep.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item glass-card mb-3 border-0">
+              <h3 class="accordion-header" id="headingTwo">
+                <button class="accordion-button collapsed bg-transparent text-white fw-bold py-3" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                  What does the $10 Diagnostic Fee cover?
+                </button>
+              </h3>
+              <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#faqAccordion">
+                <div class="accordion-body text-muted small pt-0">
+                  The $10 covers our engineer's diagnostic time and electrical multimeter tests to locate the fault. If you proceed with our repair quote, this fee is 100% waived and deducted from your final bill.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item glass-card mb-3 border-0">
+              <h3 class="accordion-header" id="headingThree">
+                <button class="accordion-button collapsed bg-transparent text-white fw-bold py-3" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                  Are your replacement parts genuine?
+                </button>
+              </h3>
+              <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#faqAccordion">
+                <div class="accordion-body text-muted small pt-0">
+                  Yes, we use only original OEM replacement parts sourced directly from manufacturers (e.g. brand-approved capacitors, armatures, thermostats, and heating elements) to ensure durability.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item glass-card mb-3 border-0">
+              <h3 class="accordion-header" id="headingFour">
+                <button class="accordion-button collapsed bg-transparent text-white fw-bold py-3" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+                  What warranty do you provide on repairs?
+                </button>
+              </h3>
+              <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour" data-bs-parent="#faqAccordion">
+                <div class="accordion-body text-muted small pt-0">
+                  All standard and major repairs are backed by an official 90-day parts and labor warranty card. If the exact same issue reoccurs within 90 days, we fix it completely free of charge.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 7: Home Pickup & Drop-off Booking CTA -->
+    <section class="py-5" id="pickup-booking">
+      <div class="container py-4">
+        <div class="glass-card p-4 p-md-5 fade-up">
+          <div class="row align-items-center g-5">
+            <div class="col-lg-7">
+              <span class="badge-accent mb-3">Book a Repair</span>
+              <h2 class="h1 fw-bold mb-3">Drop-off or Home Pickup</h2>
+              <p class="text-muted mb-4">
+                Schedule a convenient doorstep pickup or book an appointment to drop off your faulty appliance directly at our workshop.
+              </p>
+              <div class="d-flex align-items-center gap-3">
+                <div class="badge-icon bg-primary text-white rounded-circle p-2">
+                  <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h32a2 2 0 012 2v2a2 2 0 01-2 2H5a2 2 0 01-2-2V5z"></path></svg>
+                </div>
+                <div>
+                  <div class="fw-bold">Emergency Repair Hotline</div>
+                  <a href="tel:+18005558658" class="text-primary fw-bold">+1-800-555-8658</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-5 text-center text-lg-end">
+              <button class="btn-accent px-5 py-3 fs-5 pulse-glow" data-bs-toggle="modal" data-bs-target="#bookingModal">
+                <span>Book a Repair Now</span>
+                <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24" class="ms-2"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer-wrapper">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-4">
+          <div class="footer-brand">
+            <svg width="28" height="28" fill="none" stroke="currentColor" viewBox="0 0 24 24" class="me-2 text-primary"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+            VoltCraft Repairs
+          </div>
+          <p class="text-muted small mb-4">
+            The premier commercial electrical appliance repair laboratory. Dedicated to precision engineering, genuine factory spare parts, and fast turnaround.
+          </p>
+          <div class="d-flex align-items-center">
+            <a href="#" class="social-icon-btn" aria-label="Facebook"><svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"></path></svg></a>
+            <a href="#" class="social-icon-btn" aria-label="X (Twitter)"><svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"></path></svg></a>
+            <a href="#" class="social-icon-btn" aria-label="Instagram"><svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"></path></svg></a>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-2">
+          <h4 class="h6 text-white fw-bold mb-3">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home 1</a></li>
+            <li><a href="home-2.html">Home 2</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">All Services</a></li>
+            <li><a href="pricing.html">Pricing Guide</a></li>
+          </ul>
+        </div>
+
+        <div class="col-sm-6 col-lg-3">
+          <h4 class="h6 text-white fw-bold mb-3">Support & Policies</h4>
+          <ul class="footer-links">
+            <li><a href="faq.html">FAQ & Help</a></li>
+
+            <li><a href="contact.html">Contact Workshop</a></li>
+            <li><a href="coming-soon.html">Coming Soon</a></li>
+            <li><a href="404.html">404 Error Page</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3">
+          <h4 class="h6 text-white fw-bold mb-3">Newsletter</h4>
+          <p class="text-muted small">Subscribe for electrical safety tips and discount repair vouchers.</p>
+          <form class="volt-form">
+            <div class="newsletter-input-group">
+              <input type="email" class="form-control-custom" placeholder="Your email..." required>
+              <button class="btn btn-primary btn-newsletter" type="submit">Join</button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="small">&copy; 2026 VoltCraft Repair Shop. All rights reserved.</div>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" aria-label="Back to top">
+    <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 15l7-7 7 7"></path></svg>
+  </button>
+
+  <!-- Booking Modal -->
+  <div class="modal fade modal-custom" id="bookingModal" tabindex="-1" aria-labelledby="bookingModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content glass-card border-0">
+        <div class="modal-header border-0 pb-0">
+          <button type="button" class="btn-close ms-auto" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-4 pt-0">
+          <div class="row g-4">
+            <div class="col-lg-12">
+              <div class="text-center mb-4">
+                <span class="badge-accent mb-2">Book a Repair</span>
+                <h3 class="fw-bold mb-2">Drop-off or Home Pickup</h3>
+                <p class="text-muted small">Schedule a convenient doorstep pickup or book an appointment to drop off your faulty appliance.</p>
+              </div>
+              
+              <form class="volt-form">
+                <div class="row g-3">
+                  <div class="col-12">
+                    <label class="form-label small fw-bold d-block">Service Option</label>
+                    <div class="d-flex gap-4 mt-1">
+                      <div class="form-check">
+                        <input class="form-check-input" type="radio" name="serviceMethod" id="methodPickup" value="pickup" checked>
+                        <label class="form-check-label small fw-bold" for="methodPickup">
+                          🏠 Doorstep Home Pickup
+                        </label>
+                      </div>
+                      <div class="form-check">
+                        <input class="form-check-input" type="radio" name="serviceMethod" id="methodDropoff" value="dropoff">
+                        <label class="form-check-label small fw-bold" for="methodDropoff">
+                          🏢 Drop-off at Workshop
+                        </label>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label small fw-bold">Full Name</label>
+                    <input type="text" class="form-control-custom" placeholder="e.g. Alex Johnson" required>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label small fw-bold">Phone Number</label>
+                    <input type="tel" class="form-control-custom" placeholder="+1 (555) 000-0000" required>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label small fw-bold">Appliance Type</label>
+                    <select class="form-select-custom" required>
+                      <option value="">Select Appliance...</option>
+                      <option value="fan">Ceiling / Table Fan</option>
+                      <option value="iron">Electric Iron</option>
+                      <option value="mixer">Mixer / Juicer / Blender</option>
+                      <option value="geyser">Geyser / Water Heater</option>
+                      <option value="stove">Induction Stove</option>
+                      <option value="kettle">Electric Kettle / Toaster</option>
+                      <option value="other">Other Small Electrical Device</option>
+                    </select>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label small fw-bold" id="dateLabel">Preferred Pickup Date</label>
+                    <input type="date" class="form-control-custom" required>
+                  </div>
+                  <div class="col-12" id="addressFieldGroup">
+                    <label class="form-label small fw-bold">Pickup Address</label>
+                    <input type="text" id="pickupAddressInput" class="form-control-custom" placeholder="Street address, Apt, Suite, City" required>
+                  </div>
+                  <div class="col-12">
+                    <label class="form-label small fw-bold">Describe Issue (Optional)</label>
+                    <textarea class="form-control-custom" rows="3" placeholder="e.g. Mixer motor sparking or fan running slow..."></textarea>
+                  </div>
+                  <div class="col-12">
+                    <button type="submit" class="btn-accent w-100 justify-content-center py-3 fs-6">
+                      <span id="submitBtnText">Confirm Home Pickup Booking</span>
+                      <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                    </button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Custom JS -->
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

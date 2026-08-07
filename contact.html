@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact VoltCraft Workshop & Emergency Hotline</title>
+  <meta name="description" content="Get in touch with VoltCraft electrical appliance repair workshop. Call hotline, message on WhatsApp, or send a direct message.">
+  
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+  <link rel="stylesheet" href="assets/css/rtl.css">
+  <link rel="icon" href="assets/images/icons/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+
+  <!-- Navigation Header -->
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-custom fixed-top" id="mainNavbar">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">
+          <div class="brand-icon">
+            <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+          </div>
+          <span>VoltCraft</span>
+        </a>
+
+        <button class="navbar-toggler border-0" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title fw-bold">VoltCraft Menu</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+          </div>
+          <div class="offcanvas-body">
+            <ul class="navbar-nav mx-auto mb-2 mb-lg-0 align-items-lg-center">
+              <li class="nav-item"><a class="nav-link" href="index.html">Home 1</a></li>
+              <li class="nav-item"><a class="nav-link" href="home-2.html">Home 2</a></li>
+              <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+              <li class="nav-item"><a class="nav-link" href="pricing.html">Pricing</a></li>
+              <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+
+
+              <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+            </ul>
+
+            <div class="d-flex align-items-center gap-2">
+              <button class="theme-toggle-btn" aria-label="Toggle theme"></button>
+              <button class="rtl-toggle-btn" aria-label="Toggle RTL">RTL</button>
+              <button type="button" class="btn-electric ms-2" data-bs-toggle="modal" data-bs-target="#bookingModal">Book Repair</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero-wrapper text-center">
+      <div class="container">
+        <div class="max-w-700 mx-auto fade-up">
+          <span class="section-tag">Direct Communication</span>
+          <h1 class="hero-title">Contact Our Workshop</h1>
+          <p class="section-desc mx-auto">We are ready to assist with diagnostic inquiries, repair quotes, or emergency home visits.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5 bg-alt">
+      <div class="container py-4">
+        <div class="row g-5">
+          <!-- Info Column -->
+          <div class="col-lg-5 fade-up">
+            <div class="surface-card mb-4">
+              <h2 class="h4 fw-bold mb-4">Central Repair Workshop</h2>
+              
+              <div class="d-flex align-items-start gap-3 mb-4">
+                <div class="badge-icon bg-primary text-white rounded-circle p-2">📍</div>
+                <div>
+                  <div class="fw-bold">Workshop Address</div>
+                  <div class="text-muted small">742 Evergreen Terrace, Suite 100, Techville, CA 90210</div>
+                </div>
+              </div>
+
+              <div class="d-flex align-items-start gap-3 mb-4">
+                <div class="badge-icon bg-primary text-white rounded-circle p-2">📞</div>
+                <div>
+                  <div class="fw-bold">Phone & WhatsApp</div>
+                  <div class="text-muted small">+1-800-555-8658 / +1 (555) 234-5678</div>
+                </div>
+              </div>
+
+              <div class="d-flex align-items-start gap-3 mb-4">
+                <div class="badge-icon bg-primary text-white rounded-circle p-2">✉️</div>
+                <div>
+                  <div class="fw-bold">Email Support</div>
+                  <div class="text-muted small">support@voltcraftrepair.com</div>
+                </div>
+              </div>
+
+              <div class="d-flex align-items-start gap-3">
+                <div class="badge-icon bg-primary text-white rounded-circle p-2">⏰</div>
+                <div>
+                  <div class="fw-bold">Business Hours</div>
+                  <div class="text-muted small">Mon - Sat: 8:00 AM - 8:00 PM<br>Sunday: Emergency On-Call Only</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Emergency Card -->
+            <div class="glass-card p-4 text-center">
+              <span class="badge-accent mb-2">24/7 Hotline</span>
+              <h3 class="h5 fw-bold mb-2">Need Immediate Assistance?</h3>
+              <p class="small text-muted mb-3">Speak directly with an electrical engineer on call.</p>
+              <a href="tel:+18005558658" class="btn-accent w-100 justify-content-center">Call Emergency Line Now</a>
+            </div>
+          </div>
+
+          <!-- Contact Form Column -->
+          <div class="col-lg-7 fade-up">
+            <div class="surface-card p-4 p-md-5">
+              <h2 class="h3 fw-bold mb-4">Send Us a Direct Message</h2>
+              <form class="volt-form">
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label class="form-label small fw-bold">Your Name</label>
+                    <input type="text" class="form-control-custom" placeholder="John Doe" required>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label small fw-bold">Email Address</label>
+                    <input type="email" class="form-control-custom" placeholder="john@example.com" required>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label small fw-bold">Phone Number</label>
+                    <input type="tel" class="form-control-custom" placeholder="+1 (555) 000-0000" required>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label small fw-bold">Inquiry Type</label>
+                    <select class="form-select-custom" required>
+                      <option value="">Choose...</option>
+                      <option value="quote">General Repair Quote</option>
+                      <option value="pickup">Doorstep Pickup Query</option>
+                      <option value="warranty">Warranty Claim</option>
+                      <option value="other">Other</option>
+                    </select>
+                  </div>
+                  <div class="col-12">
+                    <label class="form-label small fw-bold">Message / Appliance Details</label>
+                    <textarea class="form-control-custom" rows="5" placeholder="How can our technicians help you today?" required></textarea>
+                  </div>
+                  <div class="col-12">
+                    <button type="submit" class="btn-electric w-100 justify-content-center py-3">Send Message</button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+
+        <!-- Google Map Placeholder -->
+        <div class="mt-5 fade-up">
+          <div class="surface-card p-2">
+            <div class="bg-alt rounded-3 p-5 text-center text-muted" style="min-height: 250px; display: flex; align-items: center; justify-content: center; flex-direction: column;">
+              <div class="fs-1 mb-2">🗺️</div>
+              <div class="fw-bold fs-5 text-main">Interactive Workshop Location Map</div>
+              <small>742 Evergreen Terrace, Techville, CA 90210</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- FAQ Accordions -->
+    <section class="py-5">
+      <div class="container py-4">
+        <div class="max-w-800 mx-auto fade-up">
+          <div class="text-center mb-5">
+            <h2 class="h3 fw-bold">Frequently Asked Questions</h2>
+            <p class="text-muted">Common questions about our repair services</p>
+          </div>
+          <div class="accordion" id="faqAccordion">
+            
+            <!-- Item 1 -->
+            <div class="accordion-item glass-card border-0 mb-3 overflow-hidden">
+              <h2 class="accordion-header" id="headingOne">
+                <button class="accordion-button fw-bold py-3 bg-transparent text-main" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                  How long does a standard appliance repair take?
+                </button>
+              </h2>
+              <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#faqAccordion">
+                <div class="accordion-body text-muted small">
+                  85% of standard appliance repairs (such as fan capacitors, mixer couplers, iron power cords, and kettle switches) are completed on the <strong>exact same day</strong> within 30 to 60 minutes. Complex motor rewinding or induction stove PCB board repairs take up to 24 hours.
+                </div>
+              </div>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="accordion-item glass-card border-0 mb-3 overflow-hidden">
+              <h2 class="accordion-header" id="headingTwo">
+                <button class="accordion-button collapsed fw-bold py-3 bg-transparent text-main" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                  What is covered under the 90-Day Warranty?
+                </button>
+              </h2>
+              <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#faqAccordion">
+                <div class="accordion-body text-muted small">
+                  Our 90-day warranty covers both the <strong>replacement spare parts installed</strong> and the <strong>labor performed</strong> by our technicians. If the exact same issue reoccurs within 90 days, we fix it completely free of charge or issue a full refund.
+                </div>
+              </div>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="accordion-item glass-card border-0 mb-3 overflow-hidden">
+              <h2 class="accordion-header" id="headingThree">
+                <button class="accordion-button collapsed fw-bold py-3 bg-transparent text-main" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                  How does the free doorstep pickup service work?
+                </button>
+              </h2>
+              <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#faqAccordion">
+                <div class="accordion-body text-muted small">
+                  Simply fill out our pickup request form online or call our hotline. A VoltCraft logistics technician will arrive at your home during your chosen time slot, tag your appliance, and bring it to our laboratory for diagnostic bench testing.
+                </div>
+              </div>
+            </div>
+
+            <!-- Item 4 -->
+            <div class="accordion-item glass-card border-0 mb-3 overflow-hidden">
+              <h2 class="accordion-header" id="headingFour">
+                <button class="accordion-button collapsed fw-bold py-3 bg-transparent text-main" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+                  Do you use original factory replacement parts?
+                </button>
+              </h2>
+              <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour" data-bs-parent="#faqAccordion">
+                <div class="accordion-body text-muted small">
+                  Yes! We source 100% genuine OEM spare parts directly from certified appliance manufacturers. We never use cheap counterfeit or unrated components on client appliances.
+                </div>
+              </div>
+            </div>
+
+            <!-- Item 5 -->
+            <div class="accordion-item glass-card border-0 mb-3 overflow-hidden">
+              <h2 class="accordion-header" id="headingFive">
+                <button class="accordion-button collapsed fw-bold py-3 bg-transparent text-main" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFive" aria-expanded="false" aria-controls="collapseFive">
+                  What payment methods do you accept?
+                </button>
+              </h2>
+              <div id="collapseFive" class="accordion-collapse collapse" aria-labelledby="headingFive" data-bs-parent="#faqAccordion">
+                <div class="accordion-body text-muted small">
+                  We accept cash, all major credit & debit cards, Apple Pay, Google Pay, and direct digital bank transfers upon delivery of your repaired appliance.
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer-wrapper">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-4">
+          <div class="footer-brand">
+            <svg width="28" height="28" fill="none" stroke="currentColor" viewBox="0 0 24 24" class="me-2 text-primary"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+            VoltCraft Repairs
+          </div>
+          <p class="text-muted small mb-4">
+            The premier commercial electrical appliance repair laboratory. Dedicated to precision engineering, genuine factory spare parts, and fast turnaround.
+          </p>
+          <div class="d-flex align-items-center">
+            <a href="#" class="social-icon-btn" aria-label="Facebook"><svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"></path></svg></a>
+            <a href="#" class="social-icon-btn" aria-label="X (Twitter)"><svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"></path></svg></a>
+            <a href="#" class="social-icon-btn" aria-label="Instagram"><svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"></path></svg></a>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-2">
+          <h4 class="h6 text-white fw-bold mb-3">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home 1</a></li>
+            <li><a href="home-2.html">Home 2</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">All Services</a></li>
+            <li><a href="pricing.html">Pricing Guide</a></li>
+          </ul>
+        </div>
+
+        <div class="col-sm-6 col-lg-3">
+          <h4 class="h6 text-white fw-bold mb-3">Support & Policies</h4>
+          <ul class="footer-links">
+            <li><a href="faq.html">FAQ & Help</a></li>
+
+            <li><a href="contact.html">Contact Workshop</a></li>
+            <li><a href="coming-soon.html">Coming Soon</a></li>
+            <li><a href="404.html">404 Error Page</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3">
+          <h4 class="h6 text-white fw-bold mb-3">Newsletter</h4>
+          <p class="text-muted small">Subscribe for electrical safety tips and discount repair vouchers.</p>
+          <form class="volt-form">
+            <div class="newsletter-input-group">
+              <input type="email" class="form-control-custom" placeholder="Your email..." required>
+              <button class="btn btn-primary btn-newsletter" type="submit">Join</button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="small">&copy; 2026 VoltCraft Repair Shop. All rights reserved.</div>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" aria-label="Back to top">
+    <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 15l7-7 7 7"></path></svg>
+  </button>
+
+  <!-- Booking Modal -->
+  <div class="modal fade modal-custom" id="bookingModal" tabindex="-1" aria-labelledby="bookingModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content glass-card border-0">
+        <div class="modal-header border-0 pb-0">
+          <button type="button" class="btn-close ms-auto" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-4 pt-0">
+          <div class="row g-4">
+            <div class="col-lg-12">
+              <div class="text-center mb-4">
+                <span class="badge-accent mb-2">Book a Repair</span>
+                <h3 class="fw-bold mb-2">Drop-off or Home Pickup</h3>
+                <p class="text-muted small">Schedule a convenient doorstep pickup or book an appointment to drop off your faulty appliance.</p>
+              </div>
+              
+              <form class="volt-form">
+                <div class="row g-3">
+                  <div class="col-12">
+                    <label class="form-label small fw-bold d-block">Service Option</label>
+                    <div class="d-flex gap-4 mt-1">
+                      <div class="form-check">
+                        <input class="form-check-input" type="radio" name="serviceMethod" id="methodPickup" value="pickup" checked>
+                        <label class="form-check-label small fw-bold" for="methodPickup">
+                          🏠 Doorstep Home Pickup
+                        </label>
+                      </div>
+                      <div class="form-check">
+                        <input class="form-check-input" type="radio" name="serviceMethod" id="methodDropoff" value="dropoff">
+                        <label class="form-check-label small fw-bold" for="methodDropoff">
+                          🏢 Drop-off at Workshop
+                        </label>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label small fw-bold">Full Name</label>
+                    <input type="text" class="form-control-custom" placeholder="e.g. Alex Johnson" required>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label small fw-bold">Phone Number</label>
+                    <input type="tel" class="form-control-custom" placeholder="+1 (555) 000-0000" required>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label small fw-bold">Appliance Type</label>
+                    <select class="form-select-custom" required>
+                      <option value="">Select Appliance...</option>
+                      <option value="fan">Ceiling / Table Fan</option>
+                      <option value="iron">Electric Iron</option>
+                      <option value="mixer">Mixer / Juicer / Blender</option>
+                      <option value="geyser">Geyser / Water Heater</option>
+                      <option value="stove">Induction Stove</option>
+                      <option value="kettle">Electric Kettle / Toaster</option>
+                      <option value="other">Other Small Electrical Device</option>
+                    </select>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label small fw-bold" id="dateLabel">Preferred Pickup Date</label>
+                    <input type="date" class="form-control-custom" required>
+                  </div>
+                  <div class="col-12" id="addressFieldGroup">
+                    <label class="form-label small fw-bold">Pickup Address</label>
+                    <input type="text" id="pickupAddressInput" class="form-control-custom" placeholder="Street address, Apt, Suite, City" required>
+                  </div>
+                  <div class="col-12">
+                    <label class="form-label small fw-bold">Describe Issue (Optional)</label>
+                    <textarea class="form-control-custom" rows="3" placeholder="e.g. Mixer motor sparking or fan running slow..."></textarea>
+                  </div>
+                  <div class="col-12">
+                    <button type="submit" class="btn-accent w-100 justify-content-center py-3 fs-6">
+                      <span id="submitBtnText">Confirm Home Pickup Booking</span>
+                      <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                    </button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
