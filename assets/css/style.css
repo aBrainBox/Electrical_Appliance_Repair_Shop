@@ -128,6 +128,10 @@ p {
   color: var(--text-light) !important;
 }
 
+.text-main {
+  color: var(--text-main) !important;
+}
+
 a {
   color: var(--primary);
   text-decoration: none;
@@ -575,7 +579,8 @@ img {
   .timeline-track::before {
     top: 0;
     bottom: 0;
-    left: 24px;
+    left: 50%;
+    transform: translateX(-50%);
     width: 4px;
     height: 100%;
   }
@@ -958,6 +963,10 @@ img {
   background-color: var(--bg-alt) !important;
 }
 
+.max-w-700 {
+  max-width: 700px;
+}
+
 /* Newsletter Input Group Alignment */
 .newsletter-input-group {
   position: relative;
@@ -994,3 +1003,108 @@ img {
   background-color: var(--primary-hover) !important;
   transform: scale(1.02);
 }
+
+/* --------------------------------------------------------------------------
+   12. Mobile & Tablet Views Centering Override (max-width: 991.98px)
+   -------------------------------------------------------------------------- */
+@media (max-width: 991.98px) {
+  /* Center align text generally in main, footer, modals and offcanvas */
+  main, footer, .modal-custom, .offcanvas {
+    text-align: center !important;
+  }
+  
+  main h1, main h2, main h3, main h4, main h5, main h6,
+  main p, main span, main li, main a, main label, main input, main select, main textarea,
+  footer h1, footer h2, footer h3, footer h4, footer h5, footer h6,
+  footer p, footer span, footer li, footer a,
+  .modal-custom h1, .modal-custom h2, .modal-custom h3, .modal-custom h4, .modal-custom h5, .modal-custom h6,
+  .modal-custom p, .modal-custom span, .modal-custom li, .modal-custom a, .modal-custom label,
+  .offcanvas h1, .offcanvas h2, .offcanvas h3, .offcanvas h4, .offcanvas h5, .offcanvas h6,
+  .offcanvas p, .offcanvas span, .offcanvas li, .offcanvas a, .offcanvas label {
+    text-align: center !important;
+  }
+
+  /* Center flex layouts */
+  main .d-flex, footer .d-flex, .modal-custom .d-flex, .offcanvas .d-flex {
+    justify-content: center !important;
+    align-items: center !important;
+  }
+
+  /* Center buttons */
+  main .btn, main .btn-electric, main .btn-accent, main .btn-outline-glass,
+  footer .btn, footer .btn-electric, footer .btn-accent, footer .btn-outline-glass,
+  .modal-custom .btn, .modal-custom .btn-electric, .modal-custom .btn-accent, .modal-custom .btn-outline-glass,
+  .offcanvas .btn, .offcanvas .btn-electric, .offcanvas .btn-accent, .offcanvas .btn-outline-glass {
+    display: inline-flex !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    justify-content: center !important;
+    align-items: center !important;
+    float: none !important;
+  }
+
+  /* Center images and badges */
+  main img, footer img, .modal-custom img {
+    margin-left: auto !important;
+    margin-right: auto !important;
+    float: none !important;
+  }
+  main .badge-tech, main .badge-accent, main .badge-icon, main .service-icon, main .step-number,
+  footer .badge-tech, footer .badge-accent, footer .badge-icon, footer .service-icon,
+  .modal-custom .badge-tech, .modal-custom .badge-accent, .modal-custom .badge-icon {
+    margin-left: auto !important;
+    margin-right: auto !important;
+    display: inline-flex !important;
+  }
+
+  /* Center lists */
+  main ul, main ol, footer ul, footer ol, .modal-custom ul, .modal-custom ol, .offcanvas ul, .offcanvas ol {
+    padding-left: 0 !important;
+    list-style-position: inside !important;
+  }
+
+  /* Offcanvas specific centering overrides */
+  .offcanvas .navbar-nav {
+    align-items: center !important;
+    width: 100%;
+  }
+  .offcanvas-header {
+    justify-content: center !important;
+    position: relative;
+  }
+  .offcanvas-header .btn-close {
+    position: absolute !important;
+    right: 1.5rem !important;
+    top: 50% !important;
+    transform: translateY(-50%) !important;
+    margin: 0 !important;
+  }
+  .offcanvas-body .btn-electric {
+    margin-left: 0 !important;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   13. Dark Theme Offcanvas / Hamburger Menu Overrides
+   -------------------------------------------------------------------------- */
+@media (max-width: 991.98px) {
+  [data-theme="dark"] .offcanvas {
+    background-color: var(--surface) !important;
+    color: var(--text-main) !important;
+    border-left: 1px solid var(--surface-border) !important;
+  }
+
+  [data-theme="dark"] .offcanvas-header {
+    border-bottom: 1px solid var(--surface-border) !important;
+  }
+
+  [data-theme="dark"] .offcanvas-header .offcanvas-title {
+    color: var(--heading-color) !important;
+  }
+
+  [data-theme="dark"] .offcanvas .btn-close {
+    filter: invert(1) grayscale(1) brightness(2) !important;
+  }
+}
+
+
