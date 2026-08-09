@@ -55,3 +55,13 @@
   right: auto;
   left: 20px;
 }
+
+/* Custom Accordion RTL alignment */
+[dir="rtl"] .accordion-button {
+  text-align: right !important;
+}
+
+[dir="rtl"] .accordion-button::after {
+  margin-right: auto !important;
+  margin-left: 0 !important;
+}

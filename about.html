@@ -10,13 +10,14 @@
   <link rel="stylesheet" href="assets/css/style.css">
   <link rel="stylesheet" href="assets/css/animations.css">
   <link rel="stylesheet" href="assets/css/rtl.css">
+  <link rel="icon" href="assets/images/icons/favicon.png" type="image/png">
   <link rel="icon" href="assets/images/icons/favicon.svg" type="image/svg+xml">
 </head>
 <body>
 
   <!-- Navigation Header -->
   <header>
-    <nav class="navbar navbar-expand-lg navbar-custom fixed-top" id="mainNavbar">
+    <nav class="navbar navbar-expand-xl navbar-custom fixed-top" id="mainNavbar">
       <div class="container">
         <a class="navbar-brand" href="index.html">
           <div class="brand-icon">
@@ -35,7 +36,7 @@
             <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
           </div>
           <div class="offcanvas-body">
-            <ul class="navbar-nav mx-auto mb-2 mb-lg-0 align-items-lg-center">
+            <ul class="navbar-nav mx-auto mb-2 mb-xl-0 align-items-xl-center">
               <li class="nav-item"><a class="nav-link" href="index.html">Home 1</a></li>
               <li class="nav-item"><a class="nav-link" href="home-2.html">Home 2</a></li>
               <li class="nav-item"><a class="nav-link active" href="about.html">About</a></li>
@@ -44,10 +45,12 @@
               <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
             </ul>
 
-            <div class="d-flex align-items-center gap-2">
-              <button class="theme-toggle-btn" aria-label="Toggle theme"></button>
-              <button class="rtl-toggle-btn" aria-label="Toggle RTL">RTL</button>
-              <button type="button" class="btn-electric ms-2" data-bs-toggle="modal" data-bs-target="#bookingModal">Book Repair</button>
+            <div class="d-flex flex-column flex-xl-row align-items-start align-items-xl-center gap-3">
+              <button type="button" class="btn-electric order-1 order-xl-2" data-bs-toggle="modal" data-bs-target="#bookingModal">Book Repair</button>
+              <div class="d-flex align-items-center gap-2 order-2 order-xl-1 mt-2 mt-xl-0">
+                <button class="theme-toggle-btn" aria-label="Toggle theme"></button>
+                <button class="rtl-toggle-btn" aria-label="Toggle RTL">RTL</button>
+              </div>
             </div>
           </div>
         </div>
@@ -98,8 +101,8 @@
           <h2 class="section-title">Mission, Vision & Values</h2>
         </div>
 
-        <div class="row g-4">
-          <div class="col-md-4 fade-up">
+        <div class="row g-4 justify-content-center">
+          <div class="col-md-6 col-lg-6 fade-up">
             <div class="glass-card p-4 text-center h-100">
               <div class="badge-icon bg-primary text-white rounded-circle p-3 mx-auto mb-3" style="width: 56px; height: 56px;">
                 <svg width="28" height="28" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
@@ -109,7 +112,7 @@
             </div>
           </div>
 
-          <div class="col-md-4 fade-up">
+          <div class="col-md-6 col-lg-6 fade-up">
             <div class="glass-card p-4 text-center h-100">
               <div class="badge-icon bg-primary text-white rounded-circle p-3 mx-auto mb-3" style="width: 56px; height: 56px;">
                 <svg width="28" height="28" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"></path></svg>
@@ -119,13 +122,23 @@
             </div>
           </div>
 
-          <div class="col-md-4 fade-up">
+          <div class="col-md-6 col-lg-6 fade-up">
             <div class="glass-card p-4 text-center h-100">
               <div class="badge-icon bg-primary text-white rounded-circle p-3 mx-auto mb-3" style="width: 56px; height: 56px;">
                 <svg width="28" height="28" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
               </div>
               <h3 class="h5 fw-bold">Our Core Values</h3>
               <p class="small text-muted mb-0">Absolute safety compliance, zero hidden fees, master technician integrity, and fast doorstep convenience.</p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-6 fade-up">
+            <div class="glass-card p-4 text-center h-100">
+              <div class="badge-icon bg-primary text-white rounded-circle p-3 mx-auto mb-3" style="width: 56px; height: 56px;">
+                <svg width="28" height="28" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+              </div>
+              <h3 class="h5 fw-bold">Our Guarantee</h3>
+              <p class="small text-muted mb-0">100% satisfaction guarantee on all repairs with comprehensive 90-day warranty coverage on parts and labor.</p>
             </div>
           </div>
         </div>
@@ -177,9 +190,9 @@
           <p class="section-desc mx-auto">Certified electrical engineers with decades of hands-on experience in motor rewinding and circuit diagnostics.</p>
         </div>
 
-        <div class="row g-4">
-          <div class="col-md-4 fade-up">
-            <div class="surface-card text-center">
+        <div class="row g-4 justify-content-center">
+          <div class="col-md-6 col-lg-6 fade-up">
+            <div class="surface-card text-center h-100">
               <div class="rounded-circle overflow-hidden mx-auto mb-3" style="width: 100px; height: 100px; border: 3px solid var(--primary-light);">
                 <img src="assets/images/tech_robert.png" alt="Robert Vance" class="w-100 h-100" style="object-fit: cover;">
               </div>
@@ -189,8 +202,8 @@
             </div>
           </div>
 
-          <div class="col-md-4 fade-up">
-            <div class="surface-card text-center">
+          <div class="col-md-6 col-lg-6 fade-up">
+            <div class="surface-card text-center h-100">
               <div class="rounded-circle overflow-hidden mx-auto mb-3" style="width: 100px; height: 100px; border: 3px solid var(--primary-light);">
                 <img src="assets/images/tech_elena.png" alt="Elena Rostova" class="w-100 h-100" style="object-fit: cover;">
               </div>
@@ -200,14 +213,25 @@
             </div>
           </div>
 
-          <div class="col-md-4 fade-up">
-            <div class="surface-card text-center">
+          <div class="col-md-6 col-lg-6 fade-up">
+            <div class="surface-card text-center h-100">
               <div class="rounded-circle overflow-hidden mx-auto mb-3" style="width: 100px; height: 100px; border: 3px solid var(--primary-light);">
                 <img src="assets/images/tech_marcus.png" alt="Marcus Thorne" class="w-100 h-100" style="object-fit: cover;">
               </div>
               <h3 class="h5 fw-bold">Marcus Thorne</h3>
               <p class="text-primary small fw-bold mb-2">Geyser & Thermal Specialist</p>
               <p class="text-muted small">Expert in water heater safety valves, heating element descaling, and insulation.</p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-6 fade-up">
+            <div class="surface-card text-center h-100">
+              <div class="rounded-circle overflow-hidden mx-auto mb-3" style="width: 100px; height: 100px; border: 3px solid var(--primary-light);">
+                <img src="assets/images/reviewer_david.png" alt="David Miller" class="w-100 h-100" style="object-fit: cover;">
+              </div>
+              <h3 class="h5 fw-bold">David Miller</h3>
+              <p class="text-primary small fw-bold mb-2">Quality Assurance Manager</p>
+              <p class="text-muted small">Ensures all repairs meet our strict safety standards and OEM factory specifications.</p>
             </div>
           </div>
         </div>
@@ -223,23 +247,29 @@
           <p class="section-desc mx-auto">We diagnose and repair appliances using commercial testing equipment for absolute safety.</p>
         </div>
 
-        <div class="row g-4">
-          <div class="col-md-4 fade-up">
+        <div class="row g-4 justify-content-center">
+          <div class="col-md-6 col-lg-6 fade-up">
             <div class="glass-card p-4 h-100">
               <h3 class="h5 fw-bold mb-2">⚡ Oscilloscopes & Waveform Analysis</h3>
               <p class="small text-muted mb-0">We inspect electrical waveforms on digital logic boards to capture micro-sparks and IGBT defects before they cause short circuits.</p>
             </div>
           </div>
-          <div class="col-md-4 fade-up">
+          <div class="col-md-6 col-lg-6 fade-up">
             <div class="glass-card p-4 h-100">
               <h3 class="h5 fw-bold mb-2">🌡 Thermal Imaging Calibration</h3>
               <p class="small text-muted mb-0">Infrared thermography scans are used on heating coils and safety thermostats to inspect load temperatures and prevent overheating.</p>
             </div>
           </div>
-          <div class="col-md-4 fade-up">
+          <div class="col-md-6 col-lg-6 fade-up">
             <div class="glass-card p-4 h-100">
               <h3 class="h5 fw-bold mb-2">🛡 ESD-Safe Diagnostic Benches</h3>
               <p class="small text-muted mb-0">All repairs are executed on electrostatic-discharge protective workstations to safeguard micro-controllers and touch circuits.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-6 fade-up">
+            <div class="glass-card p-4 h-100">
+              <h3 class="h5 fw-bold mb-2">🧽 Ultrasonic Component Cleaning</h3>
+              <p class="small text-muted mb-0">Deep cleaning of delicate mechanisms and motor parts to remove carbon buildup, grease, and moisture before reassembly.</p>
             </div>
           </div>
         </div>
@@ -300,7 +330,7 @@
           <p class="section-desc mx-auto">A streamlined, hassle-free approach to getting your appliances back in working order.</p>
         </div>
         <div class="row g-4">
-          <div class="col-md-3 fade-up">
+          <div class="col-md-6 col-lg-3 fade-up">
             <div class="surface-card text-center h-100">
               <div class="badge-icon bg-primary text-white rounded-circle d-flex align-items-center justify-content-center mx-auto mb-3" style="width: 56px; height: 56px; font-size: 1.25rem; font-weight: bold;">
                 1
@@ -309,7 +339,7 @@
               <p class="small text-muted mb-0">Schedule a pickup or drop-off online or via phone.</p>
             </div>
           </div>
-          <div class="col-md-3 fade-up" style="animation-delay: 0.1s;">
+          <div class="col-md-6 col-lg-3 fade-up" style="animation-delay: 0.1s;">
             <div class="surface-card text-center h-100">
               <div class="badge-icon bg-primary text-white rounded-circle d-flex align-items-center justify-content-center mx-auto mb-3" style="width: 56px; height: 56px; font-size: 1.25rem; font-weight: bold;">
                 2
@@ -318,7 +348,7 @@
               <p class="small text-muted mb-0">We inspect the appliance and provide a transparent quote.</p>
             </div>
           </div>
-          <div class="col-md-3 fade-up" style="animation-delay: 0.2s;">
+          <div class="col-md-6 col-lg-3 fade-up" style="animation-delay: 0.2s;">
             <div class="surface-card text-center h-100">
               <div class="badge-icon bg-primary text-white rounded-circle d-flex align-items-center justify-content-center mx-auto mb-3" style="width: 56px; height: 56px; font-size: 1.25rem; font-weight: bold;">
                 3
@@ -327,7 +357,7 @@
               <p class="small text-muted mb-0">Our technicians restore your appliance using genuine parts.</p>
             </div>
           </div>
-          <div class="col-md-3 fade-up" style="animation-delay: 0.3s;">
+          <div class="col-md-6 col-lg-3 fade-up" style="animation-delay: 0.3s;">
             <div class="surface-card text-center h-100">
               <div class="badge-icon bg-primary text-white rounded-circle d-flex align-items-center justify-content-center mx-auto mb-3" style="width: 56px; height: 56px; font-size: 1.25rem; font-weight: bold;">
                 4
@@ -347,8 +377,8 @@
           <span class="section-tag">Client Reviews</span>
           <h2 class="section-title">What Our Customers Say</h2>
         </div>
-        <div class="row g-4">
-          <div class="col-md-4 fade-up">
+        <div class="row g-4 justify-content-center">
+          <div class="col-md-6 col-lg-6 fade-up">
             <div class="surface-card">
               <div class="d-flex justify-content-between mb-2">
                 <span class="text-warning">★★★★★</span>
@@ -360,7 +390,7 @@
             </div>
           </div>
 
-          <div class="col-md-4 fade-up">
+          <div class="col-md-6 col-lg-6 fade-up">
             <div class="surface-card">
               <div class="d-flex justify-content-between mb-2">
                 <span class="text-warning">★★★★★</span>
@@ -372,7 +402,7 @@
             </div>
           </div>
 
-          <div class="col-md-4 fade-up">
+          <div class="col-md-6 col-lg-6 fade-up">
             <div class="surface-card">
               <div class="d-flex justify-content-between mb-2">
                 <span class="text-warning">★★★★★</span>
@@ -380,6 +410,18 @@
               </div>
               <p class="small text-muted mb-3">"Top notch service shop. My vintage electric iron works smoother than brand new. The 90-day warranty card gives great peace of mind."</p>
               <div class="fw-bold">Rachel Green</div>
+              <small class="text-muted">Verified Customer</small>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-6 fade-up">
+            <div class="surface-card">
+              <div class="d-flex justify-content-between mb-2">
+                <span class="text-warning">★★★★★</span>
+                <small class="text-muted">3 weeks ago</small>
+              </div>
+              <p class="small text-muted mb-3">"The only repair shop I trust with my appliances. Fast, honest, and the parts are always genuine. Their warranty is fantastic too."</p>
+              <div class="fw-bold">Sarah Jenkins</div>
               <small class="text-muted">Verified Customer</small>
             </div>
           </div>
@@ -393,9 +435,11 @@
     <div class="container">
       <div class="row g-5">
         <div class="col-lg-4">
-          <div class="footer-brand">
-            <svg width="28" height="28" fill="none" stroke="currentColor" viewBox="0 0 24 24" class="me-2 text-primary"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
-            VoltCraft Repairs
+          <div class="footer-brand d-flex align-items-center gap-2">
+            <div class="brand-icon">
+              <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+            </div>
+            <span>VoltCraft</span>
           </div>
           <p class="text-muted small mb-4">
             The premier commercial electrical appliance repair laboratory. Dedicated to precision engineering, genuine factory spare parts, and fast turnaround.

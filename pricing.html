@@ -10,13 +10,14 @@
   <link rel="stylesheet" href="assets/css/style.css">
   <link rel="stylesheet" href="assets/css/animations.css">
   <link rel="stylesheet" href="assets/css/rtl.css">
+  <link rel="icon" href="assets/images/icons/favicon.png" type="image/png">
   <link rel="icon" href="assets/images/icons/favicon.svg" type="image/svg+xml">
 </head>
 <body>
 
   <!-- Navigation Header -->
   <header>
-    <nav class="navbar navbar-expand-lg navbar-custom fixed-top" id="mainNavbar">
+    <nav class="navbar navbar-expand-xl navbar-custom fixed-top" id="mainNavbar">
       <div class="container">
         <a class="navbar-brand" href="index.html">
           <div class="brand-icon">
@@ -35,7 +36,7 @@
             <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
           </div>
           <div class="offcanvas-body">
-            <ul class="navbar-nav mx-auto mb-2 mb-lg-0 align-items-lg-center">
+            <ul class="navbar-nav mx-auto mb-2 mb-xl-0 align-items-xl-center">
               <li class="nav-item"><a class="nav-link" href="index.html">Home 1</a></li>
               <li class="nav-item"><a class="nav-link" href="home-2.html">Home 2</a></li>
               <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
@@ -44,10 +45,12 @@
               <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
             </ul>
 
-            <div class="d-flex align-items-center gap-2">
-              <button class="theme-toggle-btn" aria-label="Toggle theme"></button>
-              <button class="rtl-toggle-btn" aria-label="Toggle RTL">RTL</button>
-              <button type="button" class="btn-electric ms-2" data-bs-toggle="modal" data-bs-target="#bookingModal">Book Repair</button>
+            <div class="d-flex flex-column flex-xl-row align-items-start align-items-xl-center gap-3">
+              <button type="button" class="btn-electric order-1 order-xl-2" data-bs-toggle="modal" data-bs-target="#bookingModal">Book Repair</button>
+              <div class="d-flex align-items-center gap-2 order-2 order-xl-1 mt-2 mt-xl-0">
+                <button class="theme-toggle-btn" aria-label="Toggle theme"></button>
+                <button class="rtl-toggle-btn" aria-label="Toggle RTL">RTL</button>
+              </div>
             </div>
           </div>
         </div>
@@ -75,8 +78,8 @@
           <p class="section-desc mx-auto">Choose the repair package that fits your appliance requirements.</p>
         </div>
 
-        <div class="row g-4 align-items-center">
-          <div class="col-lg-4 fade-up">
+        <div class="row g-4 justify-content-center align-items-center">
+          <div class="col-md-6 col-lg-4 fade-up">
             <div class="pricing-card">
               <h3 class="h4 fw-bold">Minor Repairs</h3>
               <p class="text-muted small">Ideal for small switches, plugs, power cords, & cleaning.</p>
@@ -90,7 +93,7 @@
             </div>
           </div>
 
-          <div class="col-lg-4 fade-up">
+          <div class="col-md-6 col-lg-4 fade-up">
             <div class="pricing-card featured">
               <div class="pricing-badge">Most Popular</div>
               <h3 class="h4 fw-bold">Standard Repairs</h3>
@@ -106,7 +109,7 @@
             </div>
           </div>
 
-          <div class="col-lg-4 fade-up">
+          <div class="col-md-6 col-lg-4 fade-up">
             <div class="pricing-card">
               <h3 class="h4 fw-bold">Major Overhaul</h3>
               <p class="text-muted small">Motor rewinding, geyser coil overhaul, & complex electronics.</p>
@@ -215,9 +218,11 @@
     <div class="container">
       <div class="row g-5">
         <div class="col-lg-4">
-          <div class="footer-brand">
-            <svg width="28" height="28" fill="none" stroke="currentColor" viewBox="0 0 24 24" class="me-2 text-primary"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
-            VoltCraft Repairs
+          <div class="footer-brand d-flex align-items-center gap-2">
+            <div class="brand-icon">
+              <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+            </div>
+            <span>VoltCraft</span>
           </div>
           <p class="text-muted small mb-4">
             The premier commercial electrical appliance repair laboratory. Dedicated to precision engineering, genuine factory spare parts, and fast turnaround.

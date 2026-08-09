@@ -20,7 +20,7 @@ document.addEventListener('DOMContentLoaded', () => {
       if (posX > rect.width) posX = rect.width;
       
       const percentage = (posX / rect.width) * 100;
-      afterImg.style.width = `${percentage}%`;
+      afterImg.style.clipPath = `polygon(0 0, ${percentage}% 0, ${percentage}% 100%, 0 100%)`;
       handle.style.left = `${percentage}%`;
     }
 

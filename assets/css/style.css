@@ -78,11 +78,30 @@
   --text-muted: #94A3B8;
   --text-light: #64748B;
   --heading-color: #FFFFFF;
+  --primary-light: rgba(0, 102, 255, 0.15);
 
   --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.2);
   --shadow-md: 0 8px 16px -4px rgba(0, 0, 0, 0.3);
   --shadow-lg: 0 20px 35px -10px rgba(0, 0, 0, 0.5);
   --shadow-glow: 0 10px 25px rgba(0, 102, 255, 0.35);
+}
+
+[data-theme="dark"] .table {
+  --bs-table-color: var(--text-main);
+  --bs-table-bg: transparent;
+  --bs-table-border-color: var(--surface-border);
+  --bs-table-hover-bg: rgba(255, 255, 255, 0.03);
+  --bs-table-striped-bg: rgba(255, 255, 255, 0.02);
+  color: var(--text-main);
+  border-color: var(--surface-border);
+}
+
+[data-theme="dark"] .table-light {
+  --bs-table-color: var(--heading-color);
+  --bs-table-bg: rgba(255, 255, 255, 0.05);
+  --bs-table-border-color: var(--surface-border);
+  color: var(--heading-color);
+  border-color: var(--surface-border);
 }
 
 /* --------------------------------------------------------------------------
@@ -274,6 +293,11 @@ img {
   color: #60A5FA;
 }
 
+.table .badge-tech, .table .badge-accent {
+  min-width: 110px;
+  justify-content: center;
+}
+
 .badge-accent {
   display: inline-flex;
   align-items: center;
@@ -284,6 +308,43 @@ img {
   font-size: 0.85rem;
   padding: 0.35rem 0.85rem;
   border-radius: var(--radius-full);
+}
+
+.badge-icon {
+  width: 42px;
+  height: 42px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.badge-icon svg {
+  width: 20px;
+  height: 20px;
+}
+
+/* Contact Info Card Alignment Override for Mobile/Tablet */
+.contact-info-card .d-flex {
+  justify-content: flex-start !important;
+  align-items: flex-start !important;
+  text-align: left !important;
+}
+
+.contact-info-card .follow-us-row {
+  justify-content: center !important;
+  align-items: center !important;
+}
+
+.contact-info-card .badge-icon {
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+}
+
+.contact-info-card div.fw-bold,
+.contact-info-card div.text-muted,
+.contact-info-card div {
+  text-align: left !important;
 }
 
 /* Section Titles */
@@ -374,6 +435,10 @@ img {
   color: var(--primary) !important;
 }
 
+[data-theme="dark"] .navbar-toggler-icon {
+  filter: invert(1) brightness(2);
+}
+
 .theme-toggle-btn, .rtl-toggle-btn {
   width: 40px;
   height: 40px;
@@ -455,6 +520,8 @@ img {
   border-radius: var(--radius-lg);
   box-shadow: var(--shadow-lg);
   border: 1px solid var(--surface-border);
+  width: 100%;
+  height: auto;
 }
 
 .floating-badge {
@@ -469,10 +536,26 @@ img {
   align-items: center;
   gap: 0.75rem;
   animation: float 4s ease-in-out infinite;
+  z-index: 2;
 }
 
 .badge-1 { top: 10%; left: -20px; animation-delay: 0s; }
 .badge-2 { bottom: 15%; right: -20px; animation-delay: 2s; }
+
+@media (max-width: 767.98px) {
+  .floating-badge {
+    padding: 0.5rem 0.75rem;
+    gap: 0.5rem;
+  }
+  .floating-badge .fw-bold {
+    font-size: 0.9rem !important;
+  }
+  .floating-badge small {
+    font-size: 0.75rem;
+  }
+  .badge-1 { top: 5%; left: 5%; }
+  .badge-2 { bottom: 5%; right: 5%; }
+}
 
 /* --------------------------------------------------------------------------
    6. Service Cards & Appliance Features
@@ -497,7 +580,7 @@ img {
 
 .service-card-img-container {
   width: 100%;
-  height: 140px;
+  height: auto;
   overflow: hidden;
   border-radius: var(--radius-md);
   margin-bottom: 1.25rem;
@@ -505,8 +588,8 @@ img {
 
 .service-card-img-container img {
   width: 100%;
-  height: 100%;
-  object-fit: cover;
+  height: auto;
+  display: block;
   transition: var(--transition-normal);
 }
 
@@ -566,12 +649,7 @@ img {
 .timeline-track::before {
   content: '';
   position: absolute;
-  top: 50%;
-  left: 0;
-  right: 0;
-  height: 4px;
   background: var(--surface-border);
-  transform: translateY(-50%);
   z-index: 1;
 }
 
@@ -583,6 +661,16 @@ img {
     transform: translateX(-50%);
     width: 4px;
     height: 100%;
+  }
+}
+
+@media (min-width: 992px) {
+  .timeline-track::before {
+    top: 50%;
+    left: 0;
+    right: 0;
+    height: 4px;
+    transform: translateY(-50%);
   }
 }
 
@@ -718,8 +806,8 @@ img {
 }
 
 .ba-after {
-  width: 50%;
-  border-right: 3px solid var(--primary);
+  width: 100%;
+  clip-path: polygon(0 0, 50% 0, 50% 100%, 0 100%);
 }
 
 .ba-handle {
@@ -760,6 +848,7 @@ img {
   font-family: var(--font-heading);
   font-weight: 600;
   font-size: 0.85rem;
+  white-space: nowrap;
 }
 
 .ba-label-before { left: 20px; }
@@ -849,6 +938,17 @@ img {
   transform: translateY(-3px);
 }
 
+/* Ensure social icons in main content are visible on light backgrounds */
+main .social-icon-btn {
+  background: var(--primary-light);
+  color: var(--primary);
+}
+
+main .social-icon-btn:hover {
+  background: var(--primary);
+  color: #FFFFFF;
+}
+
 .footer-bottom {
   margin-top: 4rem;
   padding-top: 2rem;
@@ -917,6 +1017,11 @@ img {
 .modal-custom .btn-close:hover {
   opacity: 1;
   transform: scale(1.05);
+}
+
+[data-theme="dark"] .modal-custom .btn-close {
+  filter: invert(1) grayscale(1) brightness(2);
+  background-color: rgba(255, 255, 255, 0.12);
 }
 
 .modal-custom .modal-header {
@@ -1025,7 +1130,7 @@ img {
   }
 
   /* Center flex layouts */
-  main .d-flex, footer .d-flex, .modal-custom .d-flex, .offcanvas .d-flex {
+  main .d-flex, footer .d-flex, .modal-custom .d-flex, .offcanvas .d-flex, .hero-stats {
     justify-content: center !important;
     align-items: center !important;
   }
@@ -1079,15 +1184,12 @@ img {
     transform: translateY(-50%) !important;
     margin: 0 !important;
   }
-  .offcanvas-body .btn-electric {
-    margin-left: 0 !important;
-  }
 }
 
 /* --------------------------------------------------------------------------
    13. Dark Theme Offcanvas / Hamburger Menu Overrides
    -------------------------------------------------------------------------- */
-@media (max-width: 991.98px) {
+@media (max-width: 1199.98px) {
   [data-theme="dark"] .offcanvas {
     background-color: var(--surface) !important;
     color: var(--text-main) !important;
@@ -1104,6 +1206,49 @@ img {
 
   [data-theme="dark"] .offcanvas .btn-close {
     filter: invert(1) grayscale(1) brightness(2) !important;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   14. Scrolled Navbar + Open Offcanvas Alignment
+   -------------------------------------------------------------------------- */
+@media (max-width: 1199.98px) {
+  /* Hide hamburger toggler when offcanvas is open to prevent overlap with close button */
+  .navbar-custom:has(.offcanvas.show) .navbar-toggler {
+    display: none !important;
+  }
+
+  /* Make navbar background solid and match offcanvas background when open */
+  .navbar-custom:has(.offcanvas.show) {
+    background: var(--surface) !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    box-shadow: none !important;
+    padding: 0.75rem 0 !important;
+    border-bottom: 1px solid var(--surface-border) !important;
+  }
+
+  /* Match offcanvas header height and padding to scrolled navbar for perfect alignment */
+  .navbar-custom .offcanvas-header {
+    height: 64px !important;
+    padding: 0 1.5rem !important;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   15. Hero Section Mobile Button Consistency
+   -------------------------------------------------------------------------- */
+@media (max-width: 575.98px) {
+  .hero-wrapper .d-flex:has(> .btn-electric),
+  .hero-wrapper .d-flex:has(> .btn-accent) {
+    flex-direction: column !important;
+    align-items: center !important;
+  }
+  
+  .hero-wrapper .d-flex:has(> .btn-electric) > *,
+  .hero-wrapper .d-flex:has(> .btn-accent) > * {
+    width: 100% !important;
+    max-width: 320px !important;
   }
 }
 

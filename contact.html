@@ -10,13 +10,14 @@
   <link rel="stylesheet" href="assets/css/style.css">
   <link rel="stylesheet" href="assets/css/animations.css">
   <link rel="stylesheet" href="assets/css/rtl.css">
+  <link rel="icon" href="assets/images/icons/favicon.png" type="image/png">
   <link rel="icon" href="assets/images/icons/favicon.svg" type="image/svg+xml">
 </head>
 <body>
 
   <!-- Navigation Header -->
   <header>
-    <nav class="navbar navbar-expand-lg navbar-custom fixed-top" id="mainNavbar">
+    <nav class="navbar navbar-expand-xl navbar-custom fixed-top" id="mainNavbar">
       <div class="container">
         <a class="navbar-brand" href="index.html">
           <div class="brand-icon">
@@ -35,7 +36,7 @@
             <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
           </div>
           <div class="offcanvas-body">
-            <ul class="navbar-nav mx-auto mb-2 mb-lg-0 align-items-lg-center">
+            <ul class="navbar-nav mx-auto mb-2 mb-xl-0 align-items-xl-center">
               <li class="nav-item"><a class="nav-link" href="index.html">Home 1</a></li>
               <li class="nav-item"><a class="nav-link" href="home-2.html">Home 2</a></li>
               <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
@@ -44,10 +45,12 @@
               <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
             </ul>
 
-            <div class="d-flex align-items-center gap-2">
-              <button class="theme-toggle-btn" aria-label="Toggle theme"></button>
-              <button class="rtl-toggle-btn" aria-label="Toggle RTL">RTL</button>
-              <button type="button" class="btn-electric ms-2" data-bs-toggle="modal" data-bs-target="#bookingModal">Book Repair</button>
+            <div class="d-flex flex-column flex-xl-row align-items-start align-items-xl-center gap-3">
+              <button type="button" class="btn-electric order-1 order-xl-2" data-bs-toggle="modal" data-bs-target="#bookingModal">Book Repair</button>
+              <div class="d-flex align-items-center gap-2 order-2 order-xl-1 mt-2 mt-xl-0">
+                <button class="theme-toggle-btn" aria-label="Toggle theme"></button>
+                <button class="rtl-toggle-btn" aria-label="Toggle RTL">RTL</button>
+              </div>
             </div>
           </div>
         </div>
@@ -71,11 +74,13 @@
         <div class="row g-5">
           <!-- Info Column -->
           <div class="col-lg-5 fade-up">
-            <div class="surface-card mb-4 h-auto">
+            <div class="surface-card mb-4 h-auto contact-info-card">
               <h2 class="h4 fw-bold mb-4 text-center">Central Repair Workshop</h2>
               
               <div class="d-flex align-items-start gap-3 mb-4">
-                <div class="badge-icon bg-primary text-white rounded-circle p-2">📍</div>
+                <div class="badge-icon bg-primary text-white rounded-circle">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                </div>
                 <div>
                   <div class="fw-bold">Workshop Address</div>
                   <div class="text-muted small">742 Evergreen Terrace, Suite 100, Techville, CA 90210</div>
@@ -83,7 +88,9 @@
               </div>
 
               <div class="d-flex align-items-start gap-3 mb-4">
-                <div class="badge-icon bg-primary text-white rounded-circle p-2">📞</div>
+                <div class="badge-icon bg-primary text-white rounded-circle">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                </div>
                 <div>
                   <div class="fw-bold">Phone & WhatsApp</div>
                   <div class="text-muted small">+1-800-555-8658 / +1 (555) 234-5678</div>
@@ -91,7 +98,9 @@
               </div>
 
               <div class="d-flex align-items-start gap-3 mb-4">
-                <div class="badge-icon bg-primary text-white rounded-circle p-2">✉️</div>
+                <div class="badge-icon bg-primary text-white rounded-circle">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>
+                </div>
                 <div>
                   <div class="fw-bold">Email Support</div>
                   <div class="text-muted small">support@voltcraftrepair.com</div>
@@ -99,7 +108,9 @@
               </div>
 
               <div class="d-flex align-items-start gap-3">
-                <div class="badge-icon bg-primary text-white rounded-circle p-2">⏰</div>
+                <div class="badge-icon bg-primary text-white rounded-circle">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                </div>
                 <div>
                   <div class="fw-bold">Business Hours</div>
                   <div class="text-muted small">Mon - Sat: 8:00 AM - 8:00 PM<br>Sunday: Emergency On-Call Only</div>
@@ -107,7 +118,7 @@
               </div>
 
               <hr class="my-4 text-muted opacity-25">
-              <div class="d-flex align-items-center gap-2">
+              <div class="d-flex align-items-center justify-content-center gap-2 follow-us-row">
                 <span class="fw-bold me-2">Follow Us:</span>
                 <a href="#" class="social-icon-btn" aria-label="Facebook"><svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"></path></svg></a>
                 <a href="#" class="social-icon-btn" aria-label="X (Twitter)"><svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"></path></svg></a>
@@ -263,9 +274,11 @@
     <div class="container">
       <div class="row g-5">
         <div class="col-lg-4">
-          <div class="footer-brand">
-            <svg width="28" height="28" fill="none" stroke="currentColor" viewBox="0 0 24 24" class="me-2 text-primary"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
-            VoltCraft Repairs
+          <div class="footer-brand d-flex align-items-center gap-2">
+            <div class="brand-icon">
+              <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+            </div>
+            <span>VoltCraft</span>
           </div>
           <p class="text-muted small mb-4">
             The premier commercial electrical appliance repair laboratory. Dedicated to precision engineering, genuine factory spare parts, and fast turnaround.

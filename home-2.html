@@ -13,13 +13,14 @@
   <link rel="stylesheet" href="assets/css/style.css">
   <link rel="stylesheet" href="assets/css/animations.css">
   <link rel="stylesheet" href="assets/css/rtl.css">
+  <link rel="icon" href="assets/images/icons/favicon.png" type="image/png">
   <link rel="icon" href="assets/images/icons/favicon.svg" type="image/svg+xml">
 </head>
 <body>
 
   <!-- Header -->
   <header>
-    <nav class="navbar navbar-expand-lg navbar-custom fixed-top" id="mainNavbar">
+    <nav class="navbar navbar-expand-xl navbar-custom fixed-top" id="mainNavbar">
       <div class="container">
         <a class="navbar-brand" href="index.html">
           <div class="brand-icon">
@@ -38,7 +39,7 @@
             <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
           </div>
           <div class="offcanvas-body">
-            <ul class="navbar-nav mx-auto mb-2 mb-lg-0 align-items-lg-center">
+            <ul class="navbar-nav mx-auto mb-2 mb-xl-0 align-items-xl-center">
               <li class="nav-item"><a class="nav-link" href="index.html">Home 1</a></li>
               <li class="nav-item"><a class="nav-link active" href="home-2.html">Home 2</a></li>
               <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
@@ -47,10 +48,12 @@
               <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
             </ul>
 
-            <div class="d-flex align-items-center gap-2">
-              <button class="theme-toggle-btn" aria-label="Toggle theme"></button>
-              <button class="rtl-toggle-btn" aria-label="Toggle RTL">RTL</button>
-              <button type="button" class="btn-electric ms-2" data-bs-toggle="modal" data-bs-target="#bookingModal">Book Repair</button>
+            <div class="d-flex flex-column flex-xl-row align-items-start align-items-xl-center gap-3">
+              <button type="button" class="btn-electric order-1 order-xl-2" data-bs-toggle="modal" data-bs-target="#bookingModal">Book Repair</button>
+              <div class="d-flex align-items-center gap-2 order-2 order-xl-1 mt-2 mt-xl-0">
+                <button class="theme-toggle-btn" aria-label="Toggle theme"></button>
+                <button class="rtl-toggle-btn" aria-label="Toggle RTL">RTL</button>
+              </div>
             </div>
           </div>
         </div>
@@ -78,14 +81,18 @@
               VoltCraft is a premier electrical appliance repair center led by certified master technicians dedicated to rapid turnaround times, completely transparent flat-rate pricing, and 100% genuine OEM spare parts. We combine advanced digital diagnostic equipment with door-to-door pickup and delivery to ensure absolute customer satisfaction and long-lasting appliance performance.
             </p>
 
-            <div class="d-flex flex-wrap gap-3 mb-4">
-              <button type="button" class="btn-electric accent-glow-pulse" data-bs-toggle="modal" data-bs-target="#bookingModal">
-                <span>Schedule Repair Online</span>
-                <svg width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
-              </button>
-              <a href="#before-after" class="btn-outline-glass">
-                <span>View Before & After</span>
-              </a>
+            <div class="row gx-3 gy-3 mb-4" style="max-width: 550px;">
+              <div class="col-sm-6">
+                <button type="button" class="btn-electric accent-glow-pulse w-100 justify-content-center" data-bs-toggle="modal" data-bs-target="#bookingModal">
+                  <span>Schedule Repair Online</span>
+                  <svg width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                </button>
+              </div>
+              <div class="col-sm-6">
+                <a href="#before-after" class="btn-outline-glass w-100 justify-content-center">
+                  <span>View Before & After</span>
+                </a>
+              </div>
             </div>
 
             <div class="d-flex align-items-center gap-4 pt-3 border-top border-secondary-subtle">
@@ -117,9 +124,9 @@
           <p class="section-desc mx-auto">Explore specialized service divisions for every electrical appliance in your home.</p>
         </div>
 
-        <div class="row g-4">
+        <div class="row g-4 justify-content-center">
           <div class="col-md-6 col-lg-4 fade-up">
-            <div class="glass-card p-4 h-100">
+            <div class="glass-card p-4 h-100 d-flex flex-column">
               <div class="service-card-img-container">
                 <img src="assets/images/mixer_repair.png" alt="Kitchen Appliances" class="img-fluid">
               </div>
@@ -131,12 +138,12 @@
                 <li>✔ Touch Panel & PCB Circuit Board Repair</li>
                 <li>✔ Jar Coupling & Bearing Replacement</li>
               </ul>
-              <a href="services.html" class="btn btn-sm btn-outline-primary rounded-pill">Explore Category →</a>
+              <a href="services.html" class="btn btn-sm btn-outline-primary rounded-pill mt-auto">Explore Category →</a>
             </div>
           </div>
 
           <div class="col-md-6 col-lg-4 fade-up">
-            <div class="glass-card p-4 h-100">
+            <div class="glass-card p-4 h-100 d-flex flex-column">
               <div class="service-card-img-container">
                 <img src="assets/images/geyser_repair.png" alt="Heating Appliances" class="img-fluid">
               </div>
@@ -148,12 +155,12 @@
                 <li>✔ Dual Thermostat Safety Audit</li>
                 <li>✔ Pressure Release Valve Calibration</li>
               </ul>
-              <a href="services.html" class="btn btn-sm btn-outline-primary rounded-pill">Explore Category →</a>
+              <a href="services.html" class="btn btn-sm btn-outline-primary rounded-pill mt-auto">Explore Category →</a>
             </div>
           </div>
 
           <div class="col-md-6 col-lg-4 fade-up">
-            <div class="glass-card p-4 h-100">
+            <div class="glass-card p-4 h-100 d-flex flex-column">
               <div class="service-card-img-container">
                 <img src="assets/images/fan_repair.png" alt="Fans & Ventilation" class="img-fluid">
               </div>
@@ -165,31 +172,31 @@
                 <li>✔ Dual Ball Bearing Lubrication & Swap</li>
                 <li>✔ Speed Regulator & Capacitor Fix</li>
               </ul>
-              <a href="services.html" class="btn btn-sm btn-outline-primary rounded-pill">Explore Category →</a>
+              <a href="services.html" class="btn btn-sm btn-outline-primary rounded-pill mt-auto">Explore Category →</a>
             </div>
           </div>
 
-          <div class="col-md-6 col-lg-6 fade-up">
-            <div class="glass-card p-4 h-100">
+          <div class="col-md-6 col-lg-4 fade-up">
+            <div class="glass-card p-4 h-100 d-flex flex-column">
               <div class="service-card-img-container">
                 <img src="assets/images/small_electricals.png" alt="Small Electrical Devices" class="img-fluid">
               </div>
               <div class="badge-tech mb-3">Small Electricals</div>
               <h3 class="h4 fw-bold">Small Electrical Devices</h3>
               <p class="text-muted small">Toasters, sandwich makers, hair dryers, and personal grooming devices.</p>
-              <a href="services.html" class="btn btn-sm btn-outline-primary rounded-pill mt-2">Explore Category →</a>
+              <a href="services.html" class="btn btn-sm btn-outline-primary rounded-pill mt-auto">Explore Category →</a>
             </div>
           </div>
 
-          <div class="col-md-6 col-lg-6 fade-up">
-            <div class="glass-card p-4 h-100">
+          <div class="col-md-6 col-lg-4 fade-up">
+            <div class="glass-card p-4 h-100 d-flex flex-column">
               <div class="service-card-img-container">
                 <img src="assets/images/seasonal_appliances.png" alt="Portable & Seasonal Appliances" class="img-fluid">
               </div>
               <div class="badge-accent mb-3">Seasonal & Special</div>
               <h3 class="h4 fw-bold">Portable & Seasonal Appliances</h3>
               <p class="text-muted small">Room heaters, oil filled radiators, air coolers, and emergency power inverters.</p>
-              <a href="services.html" class="btn btn-sm btn-outline-primary rounded-pill mt-2">Explore Category →</a>
+              <a href="services.html" class="btn btn-sm btn-outline-primary rounded-pill mt-auto">Explore Category →</a>
             </div>
           </div>
         </div>
@@ -207,13 +214,13 @@
 
         <div class="fade-up">
           <div class="ba-container">
-            <!-- Before Image -->
-            <div class="ba-image" style="background-image: url('assets/images/hero_workshop.png');">
-              <span class="ba-label ba-label-before">BEFORE: Burnt Motor & Worn Cables</span>
+            <!-- Before Image (Base, shows on the right) -->
+            <div class="ba-image" style="background-image: url('assets/images/hero_workshop_before.png');">
+              <span class="ba-label ba-label-after">BEFORE: Burnt Motor & Worn Cables</span>
             </div>
-            <!-- After Image -->
-            <div class="ba-image ba-after" style="background-image: url('assets/images/technician_hero.png');">
-              <span class="ba-label ba-label-after">AFTER: Restored Factory Condition</span>
+            <!-- After Image (Overlay, shows on the left) -->
+            <div class="ba-image ba-after" style="background-image: url('assets/images/hero_workshop.png');">
+              <span class="ba-label ba-label-before">AFTER: Restored Factory Condition</span>
             </div>
             <!-- Handle -->
             <div class="ba-handle">
@@ -275,41 +282,41 @@
           <p class="section-desc mx-auto">Seamless execution from diagnostic inspection to quality testing and final delivery.</p>
         </div>
 
-        <div class="row g-4 timeline-track fade-up">
-          <div class="col-md">
-            <div class="timeline-step">
+        <div class="row g-4 justify-content-center timeline-track fade-up">
+          <div class="col-md-6 col-lg">
+            <div class="timeline-step h-100">
               <div class="step-number">1</div>
               <h3 class="h6 fw-bold">Schedule Pickup</h3>
               <p class="small text-muted mb-0">Book your appointment online or call us. Our logistics team handles transport safely.</p>
             </div>
           </div>
 
-          <div class="col-md">
-            <div class="timeline-step">
+          <div class="col-md-6 col-lg">
+            <div class="timeline-step h-100">
               <div class="step-number">2</div>
               <h3 class="h6 fw-bold">Diagnostic Audit</h3>
               <p class="small text-muted mb-0">Certified experts run digital electrical checks to pin-point components that failed.</p>
             </div>
           </div>
 
-          <div class="col-md">
-            <div class="timeline-step">
+          <div class="col-md-6 col-lg">
+            <div class="timeline-step h-100">
               <div class="step-number">3</div>
               <h3 class="h6 fw-bold">Master Fix</h3>
               <p class="small text-muted mb-0">Precision calibration, motor copper rewinding, or PCB overhaul with OEM spares.</p>
             </div>
           </div>
 
-          <div class="col-md">
-            <div class="timeline-step">
+          <div class="col-md-6 col-lg">
+            <div class="timeline-step h-100">
               <div class="step-number">4</div>
               <h3 class="h6 fw-bold">Safety Run</h3>
               <p class="small text-muted mb-0">Undergoes load testing and electrical safety compliance audits before return.</p>
             </div>
           </div>
 
-          <div class="col-md">
-            <div class="timeline-step">
+          <div class="col-md-6 col-lg">
+            <div class="timeline-step h-100">
               <div class="step-number">5</div>
               <h3 class="h6 fw-bold">Clean & Return</h3>
               <p class="small text-muted mb-0">Delivered freshly cleaned to your home, backed by a 90-day parts warranty.</p>
@@ -395,31 +402,68 @@
           <p class="section-desc mx-auto">Read authentic feedback from home owners who restored their electrical appliances with us.</p>
         </div>
 
-        <div class="row g-4">
-          <div class="col-md-4 fade-up">
-            <div class="surface-card">
-              <div class="text-warning mb-2">★★★★★</div>
-              <p class="small text-muted mb-3">"My heavy-duty mixer grinder stopped running mid-cooking. VoltCraft picked it up, replaced the armature brush, and brought it back glowing like brand new in under 5 hours!"</p>
-              <div class="fw-bold">Sarah Jenkins</div>
-              <small class="text-muted">Home Chef, Downtown</small>
+        <div class="row g-4 justify-content-center">
+          <div class="col-md-6 col-lg-6 fade-up">
+            <div class="surface-card h-100 d-flex flex-column justify-content-between">
+              <div>
+                <div class="text-warning mb-2">★★★★★</div>
+                <p class="small text-muted mb-4">"My heavy-duty mixer grinder stopped running mid-cooking. VoltCraft picked it up, replaced the armature brush, and brought it back glowing like brand new in under 5 hours!"</p>
+              </div>
+              <div class="d-flex align-items-center gap-3">
+                <img src="assets/images/reviewer_sarah.png" alt="Sarah Jenkins" class="rounded-circle object-fit-cover" style="width: 45px; height: 45px; border: 1.5px solid var(--surface-border);">
+                <div>
+                  <h4 class="h6 fw-bold mb-0">Sarah Jenkins</h4>
+                  <small class="text-muted small">Home Chef, Downtown</small>
+                </div>
+              </div>
             </div>
           </div>
 
-          <div class="col-md-4 fade-up">
-            <div class="surface-card">
-              <div class="text-warning mb-2">★★★★★</div>
-              <p class="small text-muted mb-3">"Our 25L geyser suffered from heating element failure right in peak winter. Their technician diagnosed it right at home and replaced the coil with genuine parts."</p>
-              <div class="fw-bold">David Miller</div>
-              <small class="text-muted">Resident, North Sector</small>
+          <div class="col-md-6 col-lg-6 fade-up">
+            <div class="surface-card h-100 d-flex flex-column justify-content-between">
+              <div>
+                <div class="text-warning mb-2">★★★★★</div>
+                <p class="small text-muted mb-4">"Our 25L geyser suffered from heating element failure right in peak winter. Their technician diagnosed it right at home and replaced the coil with genuine parts."</p>
+              </div>
+              <div class="d-flex align-items-center gap-3">
+                <img src="assets/images/reviewer_david.png" alt="David Miller" class="rounded-circle object-fit-cover" style="width: 45px; height: 45px; border: 1.5px solid var(--surface-border);">
+                <div>
+                  <h4 class="h6 fw-bold mb-0">David Miller</h4>
+                  <small class="text-muted small">Resident, North Sector</small>
+                </div>
+              </div>
             </div>
           </div>
 
-          <div class="col-md-4 fade-up">
-            <div class="surface-card">
-              <div class="text-warning mb-2">★★★★★</div>
-              <p class="small text-muted mb-3">"Top-tier service! Transparent flat rate pricing with no hidden diagnostic tricks. Fixed my induction stove PCB board quickly. Highly recommended!"</p>
-              <div class="fw-bold">Michael Chang</div>
-              <small class="text-muted">Restaurateur, West Suburbs</small>
+          <div class="col-md-6 col-lg-6 fade-up">
+            <div class="surface-card h-100 d-flex flex-column justify-content-between">
+              <div>
+                <div class="text-warning mb-2">★★★★★</div>
+                <p class="small text-muted mb-4">"Top-tier service! Transparent flat rate pricing with no hidden diagnostic tricks. Fixed my induction stove PCB board quickly. Highly recommended!"</p>
+              </div>
+              <div class="d-flex align-items-center gap-3">
+                <img src="assets/images/reviewer_james.png" alt="Michael Chang" class="rounded-circle object-fit-cover" style="width: 45px; height: 45px; border: 1.5px solid var(--surface-border);">
+                <div>
+                  <h4 class="h6 fw-bold mb-0">Michael Chang</h4>
+                  <small class="text-muted small">Restaurateur, West Suburbs</small>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-6 fade-up">
+            <div class="surface-card h-100 d-flex flex-column justify-content-between">
+              <div>
+                <div class="text-warning mb-2">★★★★★</div>
+                <p class="small text-muted mb-4">"Very prompt and professional! My microwave was sparking and they fixed the magnetron safely. The online booking and tracking was super easy."</p>
+              </div>
+              <div class="d-flex align-items-center gap-3">
+                <img src="assets/images/reviewer_david.png" alt="Robert K." class="rounded-circle object-fit-cover" style="width: 45px; height: 45px; border: 1.5px solid var(--surface-border);">
+                <div>
+                  <h4 class="h6 fw-bold mb-0">Robert K.</h4>
+                  <small class="text-muted small">Business Owner, East Bay</small>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -446,9 +490,11 @@
     <div class="container">
       <div class="row g-5">
         <div class="col-lg-4">
-          <div class="footer-brand">
-            <svg width="28" height="28" fill="none" stroke="currentColor" viewBox="0 0 24 24" class="me-2 text-primary"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
-            VoltCraft Repairs
+          <div class="footer-brand d-flex align-items-center gap-2">
+            <div class="brand-icon">
+              <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+            </div>
+            <span>VoltCraft</span>
           </div>
           <p class="text-muted small mb-4">
             The premier commercial electrical appliance repair laboratory. Dedicated to precision engineering, genuine factory spare parts, and fast turnaround.

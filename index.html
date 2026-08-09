@@ -41,13 +41,14 @@
     }
   }
   </script>
+  <link rel="icon" href="assets/images/icons/favicon.png" type="image/png">
   <link rel="icon" href="assets/images/icons/favicon.svg" type="image/svg+xml">
 </head>
 <body>
 
   <!-- Header -->
   <header>
-    <nav class="navbar navbar-expand-lg navbar-custom fixed-top" id="mainNavbar">
+    <nav class="navbar navbar-expand-xl navbar-custom fixed-top" id="mainNavbar">
       <div class="container">
         <a class="navbar-brand" href="index.html">
           <div class="brand-icon">
@@ -66,7 +67,7 @@
             <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
           </div>
           <div class="offcanvas-body">
-            <ul class="navbar-nav mx-auto mb-2 mb-lg-0 align-items-lg-center">
+            <ul class="navbar-nav mx-auto mb-2 mb-xl-0 align-items-xl-center">
               <li class="nav-item"><a class="nav-link active" href="index.html">Home 1</a></li>
               <li class="nav-item"><a class="nav-link" href="home-2.html">Home 2</a></li>
               <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
@@ -75,10 +76,12 @@
               <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
             </ul>
 
-            <div class="d-flex align-items-center gap-2">
-              <button class="theme-toggle-btn" aria-label="Toggle theme"></button>
-              <button class="rtl-toggle-btn" aria-label="Toggle RTL">RTL</button>
-              <button type="button" class="btn-electric ms-2" data-bs-toggle="modal" data-bs-target="#bookingModal">Book Repair</button>
+            <div class="d-flex flex-column flex-xl-row align-items-start align-items-xl-center gap-3">
+              <button type="button" class="btn-electric order-1 order-xl-2" data-bs-toggle="modal" data-bs-target="#bookingModal">Book Repair</button>
+              <div class="d-flex align-items-center gap-2 order-2 order-xl-1 mt-2 mt-xl-0">
+                <button class="theme-toggle-btn" aria-label="Toggle theme"></button>
+                <button class="rtl-toggle-btn" aria-label="Toggle RTL">RTL</button>
+              </div>
             </div>
           </div>
         </div>
@@ -278,8 +281,8 @@
           <p class="section-desc mx-auto">We combine engineering expertise with absolute pricing transparency and convenience.</p>
         </div>
 
-        <div class="row g-4">
-          <div class="col-md-4 fade-up">
+        <div class="row g-4 justify-content-center">
+          <div class="col-md-6 col-lg-4 fade-up">
             <div class="surface-card h-100 text-center">
               <div class="badge-icon bg-primary text-white rounded-circle p-3 mx-auto mb-3" style="width: 56px; height: 56px;">
                 <svg width="28" height="28" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
@@ -289,7 +292,7 @@
             </div>
           </div>
 
-          <div class="col-md-4 fade-up">
+          <div class="col-md-6 col-lg-4 fade-up">
             <div class="surface-card h-100 text-center">
               <div class="badge-icon bg-primary text-white rounded-circle p-3 mx-auto mb-3" style="width: 56px; height: 56px;">
                 <svg width="28" height="28" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
@@ -299,7 +302,7 @@
             </div>
           </div>
 
-          <div class="col-md-4 fade-up">
+          <div class="col-md-6 col-lg-4 fade-up">
             <div class="surface-card h-100 text-center">
               <div class="badge-icon bg-primary text-white rounded-circle p-3 mx-auto mb-3" style="width: 56px; height: 56px;">
                 <svg width="28" height="28" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path></svg>
@@ -309,7 +312,7 @@
             </div>
           </div>
 
-          <div class="col-md-4 fade-up">
+          <div class="col-md-6 col-lg-4 fade-up">
             <div class="surface-card h-100 text-center">
               <div class="badge-icon bg-primary text-white rounded-circle p-3 mx-auto mb-3" style="width: 56px; height: 56px;">
                 <svg width="28" height="28" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"></path></svg>
@@ -319,7 +322,7 @@
             </div>
           </div>
 
-          <div class="col-md-4 fade-up">
+          <div class="col-md-6 col-lg-4 fade-up">
             <div class="surface-card h-100 text-center">
               <div class="badge-icon bg-primary text-white rounded-circle p-3 mx-auto mb-3" style="width: 56px; height: 56px;">
                 <svg width="28" height="28" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
@@ -329,7 +332,7 @@
             </div>
           </div>
 
-          <div class="col-md-4 fade-up">
+          <div class="col-md-6 col-lg-4 fade-up">
             <div class="surface-card h-100 text-center">
               <div class="badge-icon bg-primary text-white rounded-circle p-3 mx-auto mb-3" style="width: 56px; height: 56px;">
                 <svg width="28" height="28" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path></svg>
@@ -351,41 +354,41 @@
           <p class="section-desc mx-auto">Seamless execution from diagnostic inspection to quality testing and final delivery.</p>
         </div>
 
-        <div class="row g-4 timeline-track">
-          <div class="col-md">
-            <div class="timeline-step">
+        <div class="row g-4 justify-content-center timeline-track">
+          <div class="col-md-6 col-lg">
+            <div class="timeline-step h-100">
               <div class="step-number">1</div>
               <h3 class="h6 fw-bold">Diagnosis</h3>
               <p class="small text-muted mb-0">Multi-point diagnostic bench audit using digital multimeters.</p>
             </div>
           </div>
 
-          <div class="col-md">
-            <div class="timeline-step">
+          <div class="col-md-6 col-lg">
+            <div class="timeline-step h-100">
               <div class="step-number">2</div>
               <h3 class="h6 fw-bold">Estimate</h3>
               <p class="small text-muted mb-0">Transparent quote sent to your phone with detailed breakdown.</p>
             </div>
           </div>
 
-          <div class="col-md">
-            <div class="timeline-step">
+          <div class="col-md-6 col-lg">
+            <div class="timeline-step h-100">
               <div class="step-number">3</div>
               <h3 class="h6 fw-bold">Master Repair</h3>
               <p class="small text-muted mb-0">Precision component replacement & motor rewinding by experts.</p>
             </div>
           </div>
 
-          <div class="col-md">
-            <div class="timeline-step">
+          <div class="col-md-6 col-lg">
+            <div class="timeline-step h-100">
               <div class="step-number">4</div>
               <h3 class="h6 fw-bold">Quality Test</h3>
               <p class="small text-muted mb-0">Full load thermal & electrical safety compliance checking.</p>
             </div>
           </div>
 
-          <div class="col-md">
-            <div class="timeline-step">
+          <div class="col-md-6 col-lg">
+            <div class="timeline-step h-100">
               <div class="step-number">5</div>
               <h3 class="h6 fw-bold">Delivery</h3>
               <p class="small text-muted mb-0">Cleaned & packaged appliance returned with 90-day warranty card.</p>
@@ -404,8 +407,8 @@
           <p class="section-desc mx-auto">Read real feedback from local homeowners who trust VoltCraft with their small home appliances.</p>
         </div>
 
-        <div class="row g-4">
-          <div class="col-md-4 fade-up">
+        <div class="row g-4 justify-content-center">
+          <div class="col-md-6 col-lg-6 fade-up">
             <div class="glass-card p-4 h-100 d-flex flex-column justify-content-between">
               <div>
                 <div class="text-warning mb-3">
@@ -416,9 +419,7 @@
                 </p>
               </div>
               <div class="d-flex align-items-center gap-3">
-                <div class="avatar-icon bg-primary text-white rounded-circle d-flex align-items-center justify-content-center fw-bold" style="width: 45px; height: 45px;">
-                  SA
-                </div>
+                <img src="assets/images/reviewer_sarah.png" alt="Sarah Adams" class="rounded-circle object-fit-cover" style="width: 45px; height: 45px; border: 1.5px solid var(--surface-border);">
                 <div>
                   <h4 class="h6 fw-bold mb-0">Sarah Adams</h4>
                   <small class="text-muted small">Mixer Repair Client</small>
@@ -427,7 +428,7 @@
             </div>
           </div>
 
-          <div class="col-md-4 fade-up">
+          <div class="col-md-6 col-lg-6 fade-up">
             <div class="glass-card p-4 h-100 d-flex flex-column justify-content-between">
               <div>
                 <div class="text-warning mb-3">
@@ -438,9 +439,7 @@
                 </p>
               </div>
               <div class="d-flex align-items-center gap-3">
-                <div class="avatar-icon bg-success text-white rounded-circle d-flex align-items-center justify-content-center fw-bold" style="width: 45px; height: 45px; background-color: var(--success) !important;">
-                  DM
-                </div>
+                <img src="assets/images/reviewer_david.png" alt="David Miller" class="rounded-circle object-fit-cover" style="width: 45px; height: 45px; border: 1.5px solid var(--surface-border);">
                 <div>
                   <h4 class="h6 fw-bold mb-0">David Miller</h4>
                   <small class="text-muted small">Water Heater Client</small>
@@ -449,7 +448,7 @@
             </div>
           </div>
 
-          <div class="col-md-4 fade-up">
+          <div class="col-md-6 col-lg-6 fade-up">
             <div class="glass-card p-4 h-100 d-flex flex-column justify-content-between">
               <div>
                 <div class="text-warning mb-3">
@@ -460,12 +459,30 @@
                 </p>
               </div>
               <div class="d-flex align-items-center gap-3">
-                <div class="avatar-icon bg-accent text-white rounded-circle d-flex align-items-center justify-content-center fw-bold" style="width: 45px; height: 45px; background-color: var(--accent) !important;">
-                  JK
-                </div>
+                <img src="assets/images/reviewer_james.png" alt="James K." class="rounded-circle object-fit-cover" style="width: 45px; height: 45px; border: 1.5px solid var(--surface-border);">
                 <div>
                   <h4 class="h6 fw-bold mb-0">James K.</h4>
                   <small class="text-muted small">Induction Stove Client</small>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-6 fade-up">
+            <div class="glass-card p-4 h-100 d-flex flex-column justify-content-between">
+              <div>
+                <div class="text-warning mb-3">
+                  ★★★★★
+                </div>
+                <p class="small text-muted mb-4">
+                  "Fast, honest, and completely transparent with their pricing. I loved that they explained the exact issue before proceeding with the repair. Top notch."
+                </p>
+              </div>
+              <div class="d-flex align-items-center gap-3">
+                <img src="assets/images/reviewer_david.png" alt="William T." class="rounded-circle object-fit-cover" style="width: 45px; height: 45px; border: 1.5px solid var(--surface-border);">
+                <div>
+                  <h4 class="h6 fw-bold mb-0">William T.</h4>
+                  <small class="text-muted small">Appliance Service Client</small>
                 </div>
               </div>
             </div>
@@ -546,17 +563,17 @@
       <div class="container py-4">
         <div class="glass-card p-4 p-md-5 fade-up">
           <div class="row align-items-center g-5">
-            <div class="col-lg-7">
+            <div class="col-lg-7 text-center text-lg-start">
               <span class="badge-accent mb-3">Book a Repair</span>
               <h2 class="h1 fw-bold mb-3">Drop-off or Home Pickup</h2>
-              <p class="text-muted mb-4">
+              <p class="text-muted mb-4 mx-auto mx-lg-0" style="max-width: 500px;">
                 Schedule a convenient doorstep pickup or book an appointment to drop off your faulty appliance directly at our workshop.
               </p>
-              <div class="d-flex align-items-center gap-3">
-                <div class="badge-icon bg-primary text-white rounded-circle p-2">
+              <div class="d-flex align-items-center justify-content-center justify-content-lg-start gap-3 mb-4 mb-lg-0">
+                <div class="badge-icon bg-primary text-white rounded-circle p-2" style="margin-left: 0 !important; margin-right: 0 !important;">
                   <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h32a2 2 0 012 2v2a2 2 0 01-2 2H5a2 2 0 01-2-2V5z"></path></svg>
                 </div>
-                <div>
+                <div class="text-start">
                   <div class="fw-bold">Emergency Repair Hotline</div>
                   <a href="tel:+18005558658" class="text-primary fw-bold">+1-800-555-8658</a>
                 </div>
@@ -580,9 +597,11 @@
     <div class="container">
       <div class="row g-5">
         <div class="col-lg-4">
-          <div class="footer-brand">
-            <svg width="28" height="28" fill="none" stroke="currentColor" viewBox="0 0 24 24" class="me-2 text-primary"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
-            VoltCraft Repairs
+          <div class="footer-brand d-flex align-items-center gap-2">
+            <div class="brand-icon">
+              <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+            </div>
+            <span>VoltCraft</span>
           </div>
           <p class="text-muted small mb-4">
             The premier commercial electrical appliance repair laboratory. Dedicated to precision engineering, genuine factory spare parts, and fast turnaround.
