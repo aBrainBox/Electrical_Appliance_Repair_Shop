@@ -13,7 +13,7 @@
   --primary: #0066FF;
   --primary-hover: #0052CC;
   --primary-light: #E6F0FF;
-  --primary-glow: rgba(0, 102, 255, 0.25);
+  --primary-glow: rgba(0, 102, 255, 0.15);
   
   --secondary: #0B132B;
   --secondary-hover: #1C2541;
@@ -21,7 +21,7 @@
   
   --accent: #FF5E14;
   --accent-hover: #E04B00;
-  --accent-glow: rgba(255, 94, 20, 0.25);
+  --accent-glow: rgba(255, 94, 20, 0.15);
   
   --success: #10B981;
   --warning: #F59E0B;
@@ -49,7 +49,7 @@
   --shadow-sm: 0 2px 4px rgba(15, 23, 42, 0.04);
   --shadow-md: 0 8px 16px -4px rgba(15, 23, 42, 0.08);
   --shadow-lg: 0 20px 30px -10px rgba(15, 23, 42, 0.12);
-  --shadow-glow: 0 10px 25px rgba(0, 102, 255, 0.2);
+  --shadow-glow: 0 4px 12px rgba(0, 102, 255, 0.12);
 
   /* Border Radius */
   --radius-sm: 8px;
@@ -83,7 +83,7 @@
   --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.2);
   --shadow-md: 0 8px 16px -4px rgba(0, 0, 0, 0.3);
   --shadow-lg: 0 20px 35px -10px rgba(0, 0, 0, 0.5);
-  --shadow-glow: 0 10px 25px rgba(0, 102, 255, 0.35);
+  --shadow-glow: 0 4px 14px rgba(0, 102, 255, 0.18);
 }
 
 [data-theme="dark"] .table {
@@ -205,75 +205,76 @@ img {
   border-color: var(--primary);
 }
 
-/* Buttons */
-.btn-electric {
-  background: linear-gradient(135deg, var(--primary) 0%, #0044BB 100%);
+/* Buttons - Unified to Navbar's Electric Book Button Style & Effects */
+.btn-electric,
+.btn-accent,
+.btn-outline-glass,
+.btn-primary,
+.btn-secondary,
+.btn-outline-primary,
+.btn-outline-secondary,
+.btn-newsletter,
+.btn:not(.btn-close):not(.navbar-toggler):not(.theme-toggle-btn):not(.rtl-toggle-btn):not(.social-icon-btn):not(.ba-handle-btn):not(.accordion-button) {
+  background: linear-gradient(135deg, var(--primary) 0%, #0044BB 100%) !important;
   color: #FFFFFF !important;
-  font-family: var(--font-heading);
-  font-weight: 600;
+  font-family: var(--font-heading) !important;
+  font-weight: 600 !important;
   padding: 0.85rem 1.75rem;
-  border-radius: var(--radius-full);
-  border: none;
-  box-shadow: var(--shadow-glow);
+  border-radius: var(--radius-full) !important;
+  border: none !important;
+  box-shadow: 0 4px 12px rgba(0, 102, 255, 0.15) !important;
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 0.5rem;
-  transition: var(--transition-normal);
+  transition: var(--transition-normal) !important;
   cursor: pointer;
+  text-decoration: none !important;
 }
 
-.btn-electric:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 12px 28px rgba(0, 102, 255, 0.4);
+.btn-electric:hover,
+.btn-accent:hover,
+.btn-outline-glass:hover,
+.btn-primary:hover,
+.btn-secondary:hover,
+.btn-outline-primary:hover,
+.btn-outline-secondary:hover,
+.btn-newsletter:hover,
+.btn:not(.btn-close):not(.navbar-toggler):not(.theme-toggle-btn):not(.rtl-toggle-btn):not(.social-icon-btn):not(.ba-handle-btn):not(.accordion-button):hover,
+.btn-electric:focus,
+.btn-accent:focus,
+.btn-outline-glass:focus,
+.btn-primary:focus,
+.btn-secondary:focus,
+.btn-outline-primary:focus,
+.btn-outline-secondary:focus,
+.btn-newsletter:focus,
+.btn:not(.btn-close):not(.navbar-toggler):not(.theme-toggle-btn):not(.rtl-toggle-btn):not(.social-icon-btn):not(.ba-handle-btn):not(.accordion-button):focus {
+  transform: translateY(-2px) !important;
+  box-shadow: 0 6px 16px rgba(0, 102, 255, 0.25) !important;
   color: #FFFFFF !important;
+  background: linear-gradient(135deg, #0052CC 0%, #003399 100%) !important;
+  border: none !important;
+  outline: none !important;
 }
 
-.btn-accent {
-  background: linear-gradient(135deg, var(--accent) 0%, #D94600 100%);
-  color: #FFFFFF !important;
-  font-family: var(--font-heading);
-  font-weight: 600;
-  padding: 0.85rem 1.75rem;
-  border-radius: var(--radius-full);
-  border: none;
-  box-shadow: 0 8px 20px var(--accent-glow);
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-  transition: var(--transition-normal);
-  cursor: pointer;
+.btn-electric:active,
+.btn-accent:active,
+.btn-outline-glass:active,
+.btn-primary:active,
+.btn-secondary:active,
+.btn-outline-primary:active,
+.btn-outline-secondary:active,
+.btn-newsletter:active,
+.btn:not(.btn-close):not(.navbar-toggler):not(.theme-toggle-btn):not(.rtl-toggle-btn):not(.social-icon-btn):not(.ba-handle-btn):not(.accordion-button):active {
+  transform: translateY(0px) !important;
+  box-shadow: 0 2px 8px rgba(0, 102, 255, 0.2) !important;
+  background: linear-gradient(135deg, #0044BB 0%, #002277 100%) !important;
 }
 
-.btn-accent:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 12px 28px rgba(255, 94, 20, 0.4);
-  color: #FFFFFF !important;
-}
-
-.btn-outline-glass {
-  background: rgba(255, 255, 255, 0.05);
-  border: 1px solid var(--surface-border);
-  color: var(--text-main) !important;
-  font-family: var(--font-heading);
-  font-weight: 600;
-  padding: 0.85rem 1.75rem;
-  border-radius: var(--radius-full);
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-  transition: var(--transition-normal);
-}
-
-.btn-outline-glass:hover {
-  background: var(--primary-light);
-  border-color: var(--primary);
-  color: var(--primary) !important;
-  transform: translateY(-2px);
-}
-
-[data-theme="dark"] .btn-outline-glass:hover {
-  background: rgba(0, 102, 255, 0.15);
-  color: #FFFFFF !important;
+.btn-sm {
+  padding: 0.5rem 1.25rem !important;
+  font-size: 0.875rem !important;
 }
 
 /* Badges */
@@ -421,7 +422,7 @@ img {
   align-items: center;
   justify-content: center;
   color: #FFFFFF;
-  box-shadow: var(--shadow-glow);
+  box-shadow: 0 2px 8px rgba(0, 102, 255, 0.12);
 }
 
 .nav-link {
@@ -464,10 +465,24 @@ img {
    -------------------------------------------------------------------------- */
 .hero-wrapper {
   position: relative;
-  padding: 180px 0 100px 0;
+  min-height: 440px;
+  display: flex;
+  align-items: center;
+  padding: 160px 0 90px 0;
   overflow: hidden;
   background: radial-gradient(circle at 10% 20%, rgba(0, 102, 255, 0.06) 0%, transparent 50%),
               radial-gradient(circle at 90% 80%, rgba(255, 94, 20, 0.05) 0%, transparent 50%);
+}
+
+.hero-wrapper > .container {
+  width: 100%;
+}
+
+@media (min-width: 992px) {
+  .hero-wrapper {
+    min-height: 540px;
+    padding: 170px 0 100px 0;
+  }
 }
 
 .hero-title {
@@ -859,20 +874,46 @@ img {
    10. Form Controls
    -------------------------------------------------------------------------- */
 .form-control-custom, .form-select-custom {
+  display: block;
   width: 100%;
-  background: var(--bg-alt);
+  box-sizing: border-box;
+  background-color: var(--bg-alt);
   border: 1px solid var(--surface-border);
   color: var(--text-main);
   padding: 0.85rem 1.25rem;
   border-radius: var(--radius-md);
   font-family: var(--font-body);
   font-size: 0.95rem;
+  line-height: 1.5;
+  min-height: 48px;
   transition: var(--transition-fast);
+}
+
+.form-select-custom {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='%2364748b' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m2 5 6 6 6-6'/%3e%3c/svg%3e");
+  background-repeat: no-repeat;
+  background-position: right 1.25rem center;
+  background-size: 14px 10px;
+  padding-right: 2.75rem !important;
+  cursor: pointer;
+}
+
+[data-theme="dark"] .form-select-custom {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='%2394a3b8' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m2 5 6 6 6-6'/%3e%3c/svg%3e");
+}
+
+.form-select-custom option {
+  background-color: var(--surface);
+  color: var(--text-main);
+  padding: 0.5rem 1rem;
 }
 
 .form-control-custom:focus, .form-select-custom:focus {
   outline: none;
-  background: var(--surface);
+  background-color: var(--surface);
   border-color: var(--primary);
   box-shadow: 0 0 0 4px var(--primary-glow);
 }
@@ -896,8 +937,17 @@ img {
   font-family: var(--font-heading);
   font-weight: 800;
   font-size: 1.5rem;
-  color: #FFFFFF;
+  color: #FFFFFF !important;
+  text-decoration: none !important;
   margin-bottom: 1rem;
+  display: inline-flex;
+  transition: var(--transition-fast);
+}
+
+.footer-brand:hover {
+  color: #FFFFFF !important;
+  opacity: 0.9;
+  transform: translateY(-1px);
 }
 
 .footer-links {
@@ -1092,30 +1142,101 @@ main .social-icon-btn:hover {
   bottom: 4px;
   border-radius: var(--radius-full) !important;
   padding: 0 1.25rem !important;
-  font-family: var(--font-heading);
-  font-weight: 600;
+  font-family: var(--font-heading) !important;
+  font-weight: 600 !important;
   font-size: 0.85rem !important;
   z-index: 5;
   display: flex;
   align-items: center;
   justify-content: center;
   border: none !important;
-  background-color: var(--primary) !important;
+  background: linear-gradient(135deg, var(--primary) 0%, #0044BB 100%) !important;
   color: #FFFFFF !important;
-  transition: var(--transition-fast);
+  box-shadow: 0 4px 12px rgba(0, 102, 255, 0.15) !important;
+  transition: var(--transition-normal) !important;
 }
 
 .btn-newsletter:hover {
-  background-color: var(--primary-hover) !important;
-  transform: scale(1.02);
+  background: linear-gradient(135deg, #0052CC 0%, #003399 100%) !important;
+  transform: translateY(-2px) !important;
+  box-shadow: 0 6px 16px rgba(0, 102, 255, 0.25) !important;
 }
 
 /* --------------------------------------------------------------------------
-   12. Mobile & Tablet Views Centering Override (max-width: 991.98px)
+   12. Mobile & Tablet Offcanvas & Layout Centering (max-width: 1199.98px / 1024px)
    -------------------------------------------------------------------------- */
+@media (max-width: 1199.98px) {
+  /* Center align text in offcanvas drawer */
+  .offcanvas,
+  .offcanvas-header,
+  .offcanvas-body,
+  .offcanvas .offcanvas-title,
+  .offcanvas .navbar-nav,
+  .offcanvas .nav-item,
+  .offcanvas .nav-link {
+    text-align: center !important;
+  }
+
+  .offcanvas-header {
+    justify-content: center !important;
+    position: relative;
+    text-align: center !important;
+  }
+
+  .offcanvas-header .offcanvas-title {
+    width: 100% !important;
+    text-align: center !important;
+  }
+
+  .offcanvas .offcanvas-body {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    text-align: center !important;
+  }
+
+  .offcanvas .navbar-nav {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 100% !important;
+    text-align: center !important;
+    padding-left: 0 !important;
+  }
+
+  .offcanvas .navbar-nav .nav-item {
+    width: 100% !important;
+    text-align: center !important;
+  }
+
+  .offcanvas .navbar-nav .nav-link {
+    display: block !important;
+    text-align: center !important;
+    margin: 0 auto !important;
+  }
+
+  .offcanvas .d-flex {
+    justify-content: center !important;
+    align-items: center !important;
+    width: 100% !important;
+  }
+
+  .offcanvas .btn,
+  .offcanvas .btn-electric,
+  .offcanvas .btn-accent,
+  .offcanvas .btn-outline-glass {
+    display: inline-flex !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    justify-content: center !important;
+    align-items: center !important;
+  }
+}
+
 @media (max-width: 991.98px) {
-  /* Center align text generally in main, footer, modals and offcanvas */
-  main, footer, .modal-custom, .offcanvas {
+  /* Center align content generally on mobile screens in main, footer, modals */
+  main, footer, .modal-custom {
     text-align: center !important;
   }
   
@@ -1124,23 +1245,19 @@ main .social-icon-btn:hover {
   footer h1, footer h2, footer h3, footer h4, footer h5, footer h6,
   footer p, footer span, footer li, footer a,
   .modal-custom h1, .modal-custom h2, .modal-custom h3, .modal-custom h4, .modal-custom h5, .modal-custom h6,
-  .modal-custom p, .modal-custom span, .modal-custom li, .modal-custom a, .modal-custom label,
-  .offcanvas h1, .offcanvas h2, .offcanvas h3, .offcanvas h4, .offcanvas h5, .offcanvas h6,
-  .offcanvas p, .offcanvas span, .offcanvas li, .offcanvas a, .offcanvas label {
+  .modal-custom p, .modal-custom span, .modal-custom li, .modal-custom a, .modal-custom label {
     text-align: center !important;
   }
 
-  /* Center flex layouts */
-  main .d-flex, footer .d-flex, .modal-custom .d-flex, .offcanvas .d-flex, .hero-stats {
+  /* Center flex layouts & buttons */
+  main .d-flex, footer .d-flex, .modal-custom .d-flex, .hero-stats {
     justify-content: center !important;
     align-items: center !important;
   }
 
-  /* Center buttons */
   main .btn, main .btn-electric, main .btn-accent, main .btn-outline-glass,
   footer .btn, footer .btn-electric, footer .btn-accent, footer .btn-outline-glass,
-  .modal-custom .btn, .modal-custom .btn-electric, .modal-custom .btn-accent, .modal-custom .btn-outline-glass,
-  .offcanvas .btn, .offcanvas .btn-electric, .offcanvas .btn-accent, .offcanvas .btn-outline-glass {
+  .modal-custom .btn, .modal-custom .btn-electric, .modal-custom .btn-accent, .modal-custom .btn-outline-glass {
     display: inline-flex !important;
     margin-left: auto !important;
     margin-right: auto !important;
@@ -1164,20 +1281,11 @@ main .social-icon-btn:hover {
   }
 
   /* Center lists */
-  main ul, main ol, footer ul, footer ol, .modal-custom ul, .modal-custom ol, .offcanvas ul, .offcanvas ol {
+  main ul, main ol, footer ul, footer ol, .modal-custom ul, .modal-custom ol {
     padding-left: 0 !important;
     list-style-position: inside !important;
   }
 
-  /* Offcanvas specific centering overrides */
-  .offcanvas .navbar-nav {
-    align-items: center !important;
-    width: 100%;
-  }
-  .offcanvas-header {
-    justify-content: center !important;
-    position: relative;
-  }
   .offcanvas-header .btn-close {
     position: absolute !important;
     right: 1.5rem !important;
@@ -1211,12 +1319,18 @@ main .social-icon-btn:hover {
 }
 
 /* --------------------------------------------------------------------------
-   14. Scrolled Navbar + Open Offcanvas Alignment
+   14. Scrolled Navbar + Open Offcanvas Alignment & Menu Item Stability
    -------------------------------------------------------------------------- */
 @media (max-width: 1199.98px) {
-  /* Hide hamburger toggler when offcanvas is open to prevent overlap with close button */
+  /* Smoothly fade toggler without abrupt display:none DOM reflows */
+  .navbar-custom .navbar-toggler {
+    opacity: 1;
+    transition: opacity 0.2s ease;
+  }
+
   .navbar-custom:has(.offcanvas.show) .navbar-toggler {
-    display: none !important;
+    opacity: 0 !important;
+    pointer-events: none !important;
   }
 
   /* Make navbar background solid and match offcanvas background when open */
@@ -1233,6 +1347,38 @@ main .social-icon-btn:hover {
   .navbar-custom .offcanvas-header {
     height: 64px !important;
     padding: 0 1.5rem !important;
+  }
+
+  /* Ensure offcanvas menu options remain 100% stable, hardware-accelerated, and flicker-free */
+  .offcanvas,
+  .offcanvas-body,
+  .offcanvas .navbar-nav,
+  .offcanvas .nav-item,
+  .offcanvas .nav-link {
+    opacity: 1 !important;
+    visibility: visible !important;
+    -webkit-tap-highlight-color: transparent !important;
+    backface-visibility: hidden !important;
+    -webkit-backface-visibility: hidden !important;
+    transform: translateZ(0);
+  }
+
+  /* Prevent link text from flickering, flashing, or hiding on click, focus, or tap */
+  .offcanvas .nav-link,
+  .offcanvas .nav-link:focus,
+  .offcanvas .nav-link:active,
+  .offcanvas .nav-link:hover {
+    opacity: 1 !important;
+    visibility: visible !important;
+    outline: none !important;
+    box-shadow: none !important;
+    text-decoration: none !important;
+    transition: color 0.2s ease, background-color 0.2s ease !important;
+  }
+
+  /* Smooth GPU-accelerated drawer transition */
+  .offcanvas.offcanvas-end {
+    transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1) !important;
   }
 }
 
